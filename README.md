@@ -4,7 +4,7 @@ I'm an AI Software engineer where I work on the machine learning platform behind
 
 MS in Data Science, Montclair State University (2026). I live in New Jersey and I'm authorized to work in the U.S. without sponsorship.
 
-[Portfolio](https://mekala27-45.github.io) · [LinkedIn](https://www.linkedin.com/in/ajaymekala/) · [Email](mailto:mekalaajayk@gmail.com)
+· [Email](mailto:mekalaajayk@gmail.com)
 
 ## At work
 
