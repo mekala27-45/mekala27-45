@@ -8,11 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ajaymekala/"><strong>LinkedIn</strong></a>
-  &nbsp; / &nbsp;
-  <a href="mailto:mekalaajayk@gmail.com"><strong>Email</strong></a>
-  &nbsp; / &nbsp;
-  <a href="#selected-work"><strong>Explore my work</strong></a>
+  <a href="https://www.linkedin.com/in/ajaymekala/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:mekalaajayk@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Ajay" /></a>
+  &nbsp; <a href="#selected-work"><strong>Explore my work ↓</strong></a>
 </p>
 
 ---
@@ -106,7 +104,30 @@ Frozen experiment designs, deterministic assignment, and sequential analysis, wi
 </tr>
 </table>
 
-## Technical range
+## Technology toolkit
+
+**Languages & application development**
+
+![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white)
+
+**AI, machine learning & MLOps**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat-square&logo=mlflow&logoColor=blue)
+
+**Data platforms & storage**
+
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=flat-square&logo=apachespark&logoColor=black) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=flat-square&logo=apachekafka) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=Apache%20Airflow&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=flat-square&logo=snowflake&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white)
+
+**Data science & visualization**
+
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat-square&logo=scipy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat-square&logo=plotly&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+**Cloud, infrastructure & delivery**
+
+![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat-square&logo=terraform&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
+
+<details>
+<summary><strong>Full technical range and methods</strong></summary>
 
 | Area | Tools and methods |
 | :--- | :--- |
@@ -116,6 +137,8 @@ Frozen experiment designs, deterministic assignment, and sequential analysis, wi
 | **Data science &amp; analytics** | pandas, NumPy, SciPy, Polars, statsmodels, DuckDB; experimentation, forecasting, statistical analysis |
 | **Software engineering** | Python, TypeScript, JavaScript, FastAPI, React, Next.js, PostgreSQL, REST APIs, automated testing |
 | **Cloud &amp; delivery** | Azure, Docker, Kubernetes, Terraform, Git, GitHub Actions, CI/CD, observability |
+
+</details>
 
 ## How I build
 
@@ -140,6 +163,13 @@ Frozen experiment designs, deterministic assignment, and sequential analysis, wi
 
 </details>
 
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/mekala27-45?tab=repositories"><img src="https://github-readme-stats.shion.dev/api?username=mekala27-45&amp;theme=gotham&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false" alt="GitHub public repository statistics for Ajay Mekala" width="440" /></a>
+  <a href="https://github.com/mekala27-45?tab=repositories"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mekala27-45&amp;theme=gotham&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false&amp;layout=compact" alt="Languages used across Ajay Mekala's public repositories" width="290" /></a>
+</p>
+
 ---
 
 <p align="center">
@@ -149,3 +179,5 @@ Frozen experiment designs, deterministic assignment, and sequential analysis, wi
   &nbsp; · &nbsp;
   <a href="mailto:mekalaajayk@gmail.com">mekalaajayk@gmail.com</a>
 </p>
+
+<!-- Technology and social badges generated with GPRM: https://gprm.itsvg.in/ -->
