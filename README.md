@@ -10,12 +10,3 @@
 
 Older and smaller: [intent-sentinel](https://github.com/mekala27-45/intent-sentinel) (purchase intent model with drift monitoring), [edge-vision](https://github.com/mekala27-45/edge-vision) (INT8 MobileNetV2 running in the browser), [grounded-rag](https://github.com/mekala27-45/grounded-rag) (hybrid retrieval evaluated on SciFact) and [nanogpt-lab](https://github.com/mekala27-45/nanogpt-lab) (a small Llama-style transformer with ablations).
 
-## Tools
-
-- Languages: Python, SQL, TypeScript, Go, Bash
-- ML: PyTorch, TensorFlow, scikit-learn, XGBoost, LightGBM, Hugging Face Transformers
-- MLOps: MLflow, Weights & Biases, Databricks, Docker, Kubernetes, Terraform, FastAPI
-- Data: Spark and PySpark, Delta Lake, Airflow, Kafka, dbt, DuckDB, Postgres
-- Cloud: Azure, AWS, GCP
-
-I'm looking for ML engineering, MLOps and model evaluation roles, remote or around New York. Email is the fastest way to reach me.
