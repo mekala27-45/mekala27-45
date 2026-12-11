@@ -11,9 +11,7 @@
 
 ---
 
-I build **AI systems, data platforms, and the software that connects them**. My experience spans Walmart and Tech Mahindra; my public work explores retrieval, agent evaluation, analytics, experimentation, and reliable backend services.
 
-I care about what happens after a prototype works: how it is evaluated, how data moves through it, how failures are handled, and how another engineer can reproduce the result.
 
 ## Selected work
 
