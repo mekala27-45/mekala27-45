@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>AI &amp; Data Engineer · Machine Learning · Software Engineering</strong><br />
+  <strong>Software Engineering</strong><br />
   Teaneck, New Jersey · MS in Data Science, Montclair State University
 </p>
 
