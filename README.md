@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./assets/ajay-mekala-banner.png" alt="Ajay Mekala. AI, Data, Software. From data to dependable systems." width="100%" />
-</p>
-
-<p align="center">
   <strong>AI &amp; Data Engineer · Machine Learning · Software Engineering</strong><br />
   Teaneck, New Jersey · MS in Data Science, Montclair State University
 </p>
