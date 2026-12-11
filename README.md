@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>Artificial Intelligence, Data Science, Software Engineering, Security</strong><br />
+  <strong>Artificial Intelligence, Data Science, Software Engineering, Security, Networking</strong><br />
   Teaneck, New Jersey · MS in Data Science, Montclair State University
 </p>
 
