@@ -1,0 +1,27 @@
+# Engineering projects
+
+[Profile](https://github.com/mekala27-45) · [Live portfolio](https://mekala27-45.github.io/) · [Open-source contributions](CONTRIBUTIONS.md)
+
+## Choose a problem
+
+| Area | Question | Code and evidence |
+| --- | --- | --- |
+| Applied AI and agents | Which tasks stop working when I switch coding agents? | [Trajectory](https://github.com/mekala27-45/trajectory) · [Compare two runs](https://mekala27-45.github.io/trajectory/reliability/) |
+| Machine learning and search | Does fine-tuning rank relevant papers higher across 300 held-out queries? | [Hardcase](https://github.com/mekala27-45/hardcase) · [Try search](https://mekala27-45.github.io/hardcase/) |
+| Deep learning | What changes when a decoder reuses previously computed keys and values? | [NanoGPT Lab](https://github.com/mekala27-45/nanogpt-lab) |
+| Computer vision | Can a browser classify a photo without uploading it? | [EdgeVision](https://github.com/mekala27-45/edge-vision) |
+| Full-stack software | How can a support agent review evidence before approving an action? | [Handoff](https://github.com/mekala27-45/handoff) |
+| Application security | How do tool permissions and redaction work when an agent streams a response? | [MCP and LLM Gateway](https://github.com/mekala27-45/mcp-llm-gateway) · [Skillgate](https://github.com/mekala27-45/skillgate) |
+| Networking and monitoring | Which DNS, TCP, TLS and HTTP delays slip past a fixed latency rule? | [Hopmark](https://github.com/mekala27-45/hopmark) · [Replay an incident](https://mekala27-45.github.io/hopmark/) |
+| Data engineering | Do two pipelines agree after duplicate and late events? | [Friction](https://github.com/mekala27-45/friction) |
+| Analytics and experimentation | When is it fair to compare delivery weeks or stop an experiment? | [Northstar](https://github.com/mekala27-45/northstar) · [Readout](https://github.com/mekala27-45/readout) |
+| Automation and reliability | How can a retry avoid booking the same appointment twice? | [MCP Retry Lab](https://github.com/mekala27-45/mcp-retry-lab) · [Replay a retry](https://mekala27-45.github.io/mcp-retry-lab/) |
+| Infrastructure and observability | Can a request succeed even when its trace disappears? | [Tracepath](https://github.com/mekala27-45/tracepath) |
+
+## Build log
+
+Dates use Eastern time. Each entry links to a runnable example and the evidence behind the result.
+
+| Date | Project | Skills | Result |
+| --- | --- | --- | --- |
+| 2026-12-18 | [Hopmark](https://github.com/mekala27-45/hopmark) · [Demo](https://mekala27-45.github.io/hopmark/) | Networking, ML, browser visualization, Node.js API | On [600 synthetic incidents](https://github.com/mekala27-45/hopmark/blob/ce6c0ef09411c98b090f7010468435247031a804/results.json), the model detected 438 and the fixed rule detected 306. The model missed 79 of 162 HTTP delays. |
