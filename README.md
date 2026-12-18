@@ -8,9 +8,20 @@
   <a href="mailto:mekalaajayk@gmail.com">Email</a>
 </p>
 
-I build backend services, data pipelines and tools for evaluating AI agents. I like tracking down errors that look like successes, from a misleading dashboard to a coding agent that passes its tests after calling a tool incorrectly.
+I build full-stack applications and AI systems. My work ranges from training transformers and running computer vision in a browser to securing agent tools and tracing network delays. I use data engineering and analytics to see where these systems fail and measure whether a fix helps.
 
 Previously worked at Walmart and Tech Mahindra.
+
+## Explore my work
+
+| Area | Start here |
+| --- | --- |
+| AI, machine learning and deep learning | [Compare coding agents](https://mekala27-45.github.io/trajectory/reliability/) · [Inside a transformer](https://github.com/mekala27-45/nanogpt-lab) · [Computer vision in the browser](https://github.com/mekala27-45/edge-vision) |
+| Full-stack software and automation | [Review a support case](https://github.com/mekala27-45/handoff) · [Replay a booking retry](https://mekala27-45.github.io/mcp-retry-lab/) |
+| Security and networking | [Check an agent's permissions](https://github.com/mekala27-45/mcp-llm-gateway) · [Find a network slowdown](https://mekala27-45.github.io/hopmark/) |
+| Data engineering and analytics | [Compare data pipelines](https://github.com/mekala27-45/friction) · [Explore 99,433 orders](https://mekala27-45.github.io/northstar/) |
+
+[All projects by skill and recent builds](https://github.com/mekala27-45/mekala27-45/blob/main/PROJECTS.md)
 
 ## Open source
 
