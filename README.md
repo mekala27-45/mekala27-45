@@ -2,7 +2,6 @@
 
 <p align="center">
   <strong><a href="https://mekala27-45.github.io/">Portfolio</a></strong> &nbsp; · &nbsp;
-  <a href="https://mekala27-45.github.io/resume">Resume</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/ajaymekala/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:mekalaajayk@gmail.com">Email</a>
 </p>
