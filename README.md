@@ -2,36 +2,67 @@
 
 <p align="center">
   <strong><a href="https://mekala27-45.github.io/">Portfolio</a></strong> &nbsp; · &nbsp;
+  <a href="https://mekala27-45.github.io/contributions">Open source</a> &nbsp; · &nbsp;
+  <a href="https://mekala27-45.github.io/writing">Case studies</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/ajaymekala/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:mekalaajayk@gmail.com">Email</a>
 </p>
 
-I build software, data pipelines and machine learning tools. I like investigating the gap between what a system reports and what actually happened, whether it’s a dashboard hiding missing data or an AI agent declaring a task complete too soon.
+I build backend services, data pipelines and tools for evaluating AI agents. I like tracking down errors that look like successes, from a misleading dashboard to a coding agent that passes its tests after calling a tool incorrectly.
 
 Previously worked at Walmart and Tech Mahindra.
 
 ## Open source
 
-[**20 merged pull requests across 15 external repositories**](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amekala27-45+is%3Apublic+-user%3Amekala27-45&type=pullrequests) · December 2026
+**[20 merged pull requests in 15 external repositories](https://github.com/mekala27-45/mekala27-45/blob/main/CONTRIBUTIONS.md)** · [Filter by topic](https://mekala27-45.github.io/contributions) · December 2026
 
-| Project | What I fixed |
+| Project | What changed |
 | --- | --- |
-| [Google MCP Toolbox](https://github.com/googleapis/mcp-toolbox-sdk-python/pull/847) | Enabled the Python client to recover from a failed handshake with a single retry shared by concurrent callers. |
-| [XGBoost](https://github.com/dmlc/xgboost/pull/12952) | Fixed a bug that silently changed the training objective for distributed classifiers. |
-| [Feast](https://github.com/feast-dev/feast/pull/7288) | Corrected a monitoring error that reported 45% missing data when one feature was 90% empty in a test. |
-| [Uber CausalML](https://github.com/uber/causalml/pull/1104) | Corrected confidence intervals for two uplift metrics. In simulations, coverage for 95% intervals rose from 61% to 94%. |
+| [Google MCP Toolbox #847](https://github.com/googleapis/mcp-toolbox-sdk-python/pull/847) | Let the Python client recover after a failed handshake. Concurrent callers share one retry. |
+| [XGBoost #12952](https://github.com/dmlc/xgboost/pull/12952) | Stopped the distributed Dask classifier from silently replacing a selected training objective. |
+| [Feast #7288](https://github.com/feast-dev/feast/pull/7288) | Fixed a monitoring report that showed a maximum missing rate of 45% when one feature was 90% empty. |
+| [Uber CausalML #1104](https://github.com/uber/causalml/pull/1104) | Rescaled bootstrap estimates for two uplift metrics. In simulations, coverage of 95% intervals rose from 61% to 94%. |
 
-## Selected projects
+<details>
+<summary>See the other 16 merged changes</summary>
+
+| Project | What changed |
+| --- | --- |
+| [ByteDance DeerFlow #9046](https://github.com/bytedance/deer-flow/pull/9046) | Kept multiline prompts from pushing the model and token counts off the terminal status bar. |
+| [Mozilla AI any-llm #1760](https://github.com/mozilla-ai/any-llm/pull/1760) | Fixed tool schemas that described lists of Pydantic objects as lists of strings. |
+| [Mirascope #3082](https://github.com/Mirascope/mirascope/pull/3082) | Protected reusable response schemas from changes made by the Google SDK during a request. |
+| [Opik #10167](https://github.com/comet-ml/opik/pull/10167) | Corrected five Python SDK examples whose metric scores, arguments or names differed from the code. |
+| [LightRAG #5009](https://github.com/HKUDS/LightRAG/pull/5009) | Made blank evaluation settings use their defaults and rejected a zero concurrency limit that stalled runs. |
+| [aeon #4151](https://github.com/aeon-toolkit/aeon/pull/4151) | Preserved fractional results when the Yeo–Johnson transform receives integer time series. |
+| [Category Encoders #596](https://github.com/scikit-learn-contrib/category_encoders/pull/596) | Made Gray encoding respect the order of pandas categories so adjacent levels differ by one bit. |
+| [Category Encoders #595](https://github.com/scikit-learn-contrib/category_encoders/pull/595) | Fixed cross-validation for continuous targets by choosing the fold strategy based on target type. |
+| [Feast #7301](https://github.com/feast-dev/feast/pull/7301) | Aligned the dates shown in monitoring reports with the window actually queried when only an end date is given. |
+| [Apache Iceberg #4661](https://github.com/apache/iceberg-python/pull/4661) | Made deletes match scans for non-null filters on floating-point columns containing NaN. |
+| [dbt-duckdb #989](https://github.com/duckdb/dbt-duckdb/pull/989) | Added safe casting so an invalid value returns NULL without failing the entire query. |
+| [dbt-duckdb #986](https://github.com/duckdb/dbt-duckdb/pull/986) | Kept incremental merges working when a model adds a column and the target table ignores schema changes. |
+| [LanceDB #5484](https://github.com/lancedb/lancedb/pull/5484) | Fixed writes of JSON and map values when Python callers stream batches through an iterator. |
+| [LightRAG #5155](https://github.com/HKUDS/LightRAG/pull/5155) | Kept multiline HTML tables in Markdown from breaking into unrelated paragraphs during document indexing. |
+| [LightRAG #5083](https://github.com/HKUDS/LightRAG/pull/5083) | Recovered slide text when an unrecognized PowerPoint shape would otherwise stop the entire import. |
+| [DeepTutor #3344](https://github.com/HKUDS/DeepTutor/pull/3344) | Extended case-insensitive note search to Unicode so a search for STRASSE also finds Straße. |
+
+</details>
+
+## Projects you can try
 
 <a href="https://mekala27-45.github.io/frontdesk/evidence/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/frontdesk-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/frontdesk-light.svg" width="49%" alt="Frontdesk. In a local test, 50 concurrent requests produced one booking."></picture></a> <a href="https://mekala27-45.github.io/northstar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/northstar-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/northstar-light.svg" width="49%" alt="Northstar. Explore 99,433 Olist orders in a sales dashboard."></picture></a>
-<a href="https://mekala27-45.github.io/hardcase/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/hardcase-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/hardcase-light.svg" width="49%" alt="Hardcase. Compare scientific search models tested on 300 held-out queries."></picture></a> <a href="https://mekala27-45.github.io/trajectory/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/trajectory-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/trajectory-light.svg" width="49%" alt="Trajectory. Explore 120 coding agent runs across five models and twelve tasks."></picture></a>
+<a href="https://mekala27-45.github.io/hardcase/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/hardcase-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/hardcase-light.svg" width="49%" alt="Hardcase. Compare scientific search models tested on 300 held-out queries."></picture></a> <a href="https://mekala27-45.github.io/trajectory/reliability/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/trajectory-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/trajectory-light.svg" width="49%" alt="Trajectory. Explore 120 coding agent runs across five models and twelve tasks."></picture></a>
 
 **Source code** &nbsp; [Frontdesk](https://github.com/mekala27-45/frontdesk) · [Northstar](https://github.com/mekala27-45/northstar) · [Hardcase](https://github.com/mekala27-45/hardcase) · [Trajectory](https://github.com/mekala27-45/trajectory)
 
-## Engineering notes
+**[Compare agents in Trajectory](https://mekala27-45.github.io/trajectory/reliability/)** · Pick two runs on matching tasks, check the change in outcomes and replay a failure.
 
-- [Fifty requests for one appointment](https://mekala27-45.github.io/writing/preventing-double-bookings) · How I tested double bookings and caught a conflict between different time slots.
-- [What a passing score can hide](https://mekala27-45.github.io/writing/when-coding-agents-pass) · Why I checked the tool calls in 70 successful coding runs.
+## Case studies
+
+- [How Feast turned 90% into 45%](https://mekala27-45.github.io/writing/feast-missing-values) · A monitor missed a nearly empty feature.
+- [One retry for two callers](https://mekala27-45.github.io/writing/mcp-handshake-retry) · Two Python requests shared a failed connection. What should happen next?
+- [Two totals on one receipt](https://mekala27-45.github.io/writing/pagebound-receipt-totals) · The number beside TOTAL and the next number in reading order differed by 5,000 IDR.
+
+[All engineering notes](https://mekala27-45.github.io/writing) · [Pagebound work in progress](https://github.com/mekala27-45/pagebound/pull/1)
 
 <details>
 <summary>More projects in data engineering, forecasting and experimentation</summary>
