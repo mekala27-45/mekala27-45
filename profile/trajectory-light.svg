@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 230" width="630" height="230" role="img" aria-labelledby="title">
+<title id="title">Trajectory, AI EVALUATION. 120 agent runs. 5 models, 12 tasks.</title>
+<style>@media (prefers-reduced-motion:no-preference){.wave{animation:ripple 6s ease-in-out infinite}}@keyframes ripple{0%,35%,100%{opacity:1}17%{opacity:.54}}</style>
+<rect x="1" y="1" width="628" height="228" rx="22" stroke="#EAD3CC" stroke-width="2" fill="#FBF3EC"/>
+<g font-family="Segoe UI,Arial,Helvetica,sans-serif" fill="#1E0B0C">
+<text x="31" y="66" font-size="44" letter-spacing="-1" font-weight="700">Trajectory</text>
+<text x="33" y="103" font-family="Consolas,Menlo,monospace" font-size="24" font-weight="600" letter-spacing="1.75" fill="#624244">AI EVALUATION</text>
+<text x="31" y="156" font-size="32" font-weight="700" fill="#9A0B10">120 agent runs</text>
+<text x="32" y="194" font-size="27" fill="#624244">5 models, 12 tasks</text>
+</g>
+<g transform="translate(431 31)"><path fill="#F3E5DF" d="M0 0h11v11h-11zM0 13h11v11h-11zM0 26h11v11h-11zM0 39h11v11h-11zM0 52h11v11h-11zM0 104h11v11h-11zM13 0h11v11h-11zM13 13h11v11h-11zM13 26h11v11h-11zM13 78h11v11h-11zM13 91h11v11h-11zM13 143h11v11h-11zM13 156h11v11h-11zM26 0h11v11h-11zM26 13h11v11h-11zM26 65h11v11h-11zM26 130h11v11h-11zM26 143h11v11h-11zM26 156h11v11h-11zM39 0h11v11h-11zM39 52h11v11h-11zM39 117h11v11h-11zM39 130h11v11h-11zM39 143h11v11h-11zM39 156h11v11h-11zM52 0h11v11h-11zM52 39h11v11h-11zM52 52h11v11h-11zM52 104h11v11h-11zM52 117h11v11h-11zM52 130h11v11h-11zM52 143h11v11h-11zM52 156h11v11h-11zM65 0h11v11h-11zM65 52h11v11h-11zM65 65h11v11h-11zM65 117h11v11h-11zM65 130h11v11h-11zM65 143h11v11h-11zM65 156h11v11h-11zM78 0h11v11h-11zM78 13h11v11h-11zM78 26h11v11h-11zM78 78h11v11h-11zM78 143h11v11h-11zM78 156h11v11h-11zM91 0h11v11h-11zM91 13h11v11h-11zM91 26h11v11h-11zM91 39h11v11h-11zM91 91h11v11h-11zM91 156h11v11h-11zM104 0h11v11h-11zM104 13h11v11h-11zM104 26h11v11h-11zM104 39h11v11h-11zM104 52h11v11h-11zM104 104h11v11h-11zM117 0h11v11h-11zM117 13h11v11h-11zM117 26h11v11h-11zM117 39h11v11h-11zM117 52h11v11h-11zM117 104h11v11h-11zM130 0h11v11h-11zM130 13h11v11h-11zM130 26h11v11h-11zM130 39h11v11h-11zM130 78h11v11h-11zM130 91h11v11h-11zM130 143h11v11h-11zM130 156h11v11h-11zM143 0h11v11h-11zM143 13h11v11h-11zM143 65h11v11h-11zM143 130h11v11h-11zM143 143h11v11h-11zM143 156h11v11h-11zM156 0h11v11h-11zM156 52h11v11h-11zM156 117h11v11h-11zM156 130h11v11h-11zM156 143h11v11h-11zM156 156h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.00s" fill="#DA7772" d="M0 65h11v11h-11zM0 78h11v11h-11zM0 143h11v11h-11z"/>
+<path fill="#EAD3CC" d="M0 91h11v11h-11zM0 156h11v11h-11zM13 39h11v11h-11zM26 52h11v11h-11zM26 78h11v11h-11zM26 117h11v11h-11zM39 39h11v11h-11zM39 104h11v11h-11zM65 13h11v11h-11zM78 65h11v11h-11zM78 130h11v11h-11zM91 52h11v11h-11zM91 104h11v11h-11zM104 91h11v11h-11zM104 117h11v11h-11zM104 156h11v11h-11zM117 91h11v11h-11zM117 156h11v11h-11zM143 78h11v11h-11zM156 39h11v11h-11zM156 104h11v11h-11z"/>
+<path fill="#E8B0A8" d="M0 117h11v11h-11zM26 26h11v11h-11zM39 13h11v11h-11zM39 65h11v11h-11zM52 65h11v11h-11zM65 39h11v11h-11zM65 104h11v11h-11zM78 39h11v11h-11zM78 91h11v11h-11zM91 78h11v11h-11zM91 143h11v11h-11zM104 65h11v11h-11zM117 65h11v11h-11zM117 117h11v11h-11zM130 104h11v11h-11zM143 26h11v11h-11zM143 52h11v11h-11zM143 117h11v11h-11zM156 13h11v11h-11zM156 65h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.00s" fill="#9A0B10" d="M0 130h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.22s" fill="#DA7772" d="M13 52h11v11h-11zM13 65h11v11h-11zM13 104h11v11h-11zM13 130h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.22s" fill="#9A0B10" d="M13 117h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.22s" fill="#BF353D" d="M26 39h11v11h-11zM26 91h11v11h-11zM26 104h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.44s" fill="#BF353D" d="M39 26h11v11h-11zM39 78h11v11h-11zM39 91h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.44s" fill="#DA7772" d="M52 13h11v11h-11zM52 26h11v11h-11zM52 91h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.44s" fill="#9A0B10" d="M52 78h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.66s" fill="#BF353D" d="M65 26h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.66s" fill="#DA7772" d="M65 78h11v11h-11zM78 52h11v11h-11zM78 117h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.66s" fill="#9A0B10" d="M65 91h11v11h-11zM78 104h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.88s" fill="#BF353D" d="M91 65h11v11h-11zM104 78h11v11h-11zM104 130h11v11h-11zM104 143h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.88s" fill="#DA7772" d="M91 117h11v11h-11z"/>
+<path class="wave" style="animation-delay:0.88s" fill="#9A0B10" d="M91 130h11v11h-11z"/>
+<path class="wave" style="animation-delay:1.10s" fill="#DA7772" d="M117 78h11v11h-11zM117 143h11v11h-11zM130 52h11v11h-11zM130 65h11v11h-11zM130 130h11v11h-11z"/>
+<path class="wave" style="animation-delay:1.10s" fill="#9A0B10" d="M117 130h11v11h-11zM130 117h11v11h-11z"/>
+<path class="wave" style="animation-delay:1.32s" fill="#BF353D" d="M143 39h11v11h-11zM143 91h11v11h-11zM143 104h11v11h-11zM156 26h11v11h-11zM156 78h11v11h-11zM156 91h11v11h-11z"/></g>
+</svg>

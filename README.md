@@ -1,141 +1,49 @@
-<p align="center">
-  <strong>Software Engineering</strong><br />
-  Teaneck, New Jersey · MS in Data Science, Montclair State University
-</p>
+<a href="https://mekala27-45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/header-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/header-light.svg" width="100%" alt="Ajay Mekala | Software, Data and AI"></picture></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ajaymekala/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:mekalaajayk@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Ajay" /></a>
-  &nbsp; <a href="#selected-work"><strong>Explore my work ↓</strong></a>
+  <strong><a href="https://mekala27-45.github.io/">Portfolio</a></strong> &nbsp; · &nbsp;
+  <a href="https://mekala27-45.github.io/resume">Resume</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ajaymekala/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:mekalaajayk@gmail.com">Email</a>
 </p>
 
----
+I build software, data pipelines and machine learning tools. I like investigating the gap between what a system reports and what actually happened, whether it’s a dashboard hiding missing data or an AI agent declaring a task complete too soon.
 
+Previously worked at Walmart and Tech Mahindra.
 
+## Open source
 
-## Selected work
+[**20 merged pull requests across 15 external repositories**](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amekala27-45+is%3Apublic+-user%3Amekala27-45&type=pullrequests) · December 2026
 
-Six projects across AI, data, and software engineering. Each includes source code and technical evidence.
+| Project | What I fixed |
+| --- | --- |
+| [Google MCP Toolbox](https://github.com/googleapis/mcp-toolbox-sdk-python/pull/847) | Enabled the Python client to recover from a failed handshake with a single retry shared by concurrent callers. |
+| [XGBoost](https://github.com/dmlc/xgboost/pull/12952) | Fixed a bug that silently changed the training objective for distributed classifiers. |
+| [Feast](https://github.com/feast-dev/feast/pull/7288) | Corrected a monitoring error that reported 45% missing data when one feature was 90% empty in a test. |
+| [Uber CausalML](https://github.com/uber/causalml/pull/1104) | Corrected confidence intervals for two uplift metrics. In simulations, coverage for 95% intervals rose from 61% to 94%. |
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Selected projects
 
-### 01 / Hardcase
-**Retrieval training &amp; evaluation**
+<a href="https://mekala27-45.github.io/frontdesk/evidence/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/frontdesk-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/frontdesk-light.svg" width="49%" alt="Frontdesk. In a local test, 50 concurrent requests produced one booking."></picture></a> <a href="https://mekala27-45.github.io/northstar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/northstar-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/northstar-light.svg" width="49%" alt="Northstar. Explore 99,433 Olist orders in a sales dashboard."></picture></a>
+<a href="https://mekala27-45.github.io/hardcase/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/hardcase-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/hardcase-light.svg" width="49%" alt="Hardcase. Compare scientific search models tested on 300 held-out queries."></picture></a> <a href="https://mekala27-45.github.io/trajectory/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/trajectory-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/trajectory-light.svg" width="49%" alt="Trajectory. Explore 120 coding agent runs across five models and twelve tasks."></picture></a>
 
-Contrastive fine-tuning, teacher distillation, and inspectable ONNX serving, evaluated on **300 held-out queries**.
+**Source code** &nbsp; [Frontdesk](https://github.com/mekala27-45/frontdesk) · [Northstar](https://github.com/mekala27-45/northstar) · [Hardcase](https://github.com/mekala27-45/hardcase) · [Trajectory](https://github.com/mekala27-45/trajectory)
 
-<sub>Python · PyTorch · Transformers · ONNX Runtime</sub>
+## Engineering notes
 
-[Code](https://github.com/mekala27-45/hardcase) · [Workbench](https://mekala27-45.github.io/hardcase/) · [Results](https://github.com/mekala27-45/hardcase/blob/main/RESULTS.md)
-
-</td>
-<td width="50%" valign="top">
-
-### 02 / Trajectory
-**Coding-agent evaluation**
-
-Replayable traces and isolated grading across **12 benchmark tasks**, with behavioral metrics and a separately documented real-model study.
-
-<sub>Python · Docker · FastAPI · LiteLLM</sub>
-
-[Code](https://github.com/mekala27-45/trajectory) · [Replay explorer](https://mekala27-45.github.io/trajectory/) · [Model study](https://github.com/mekala27-45/trajectory/blob/main/MODEL-RESULTS.md)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 / Friction
-**Data engineering &amp; lakehouse systems**
-
-A fraud and identity-risk lakehouse with CDC, point-in-time features, and cross-engine reconciliation. Demonstrated on **synthetic payment and login data**.
-
-<sub>PySpark · Databricks · Delta Lake · LightGBM</sub>
-
-[Code](https://github.com/mekala27-45/friction) · [System evidence](https://github.com/mekala27-45/friction/blob/main/RESULTS.md)
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / Northstar
-**Analytics &amp; decision science**
-
-Governed SQL metrics, forecasting, and decision memos over **99,433 real Olist orders**, with **202 passing dbt tests** recorded.
-
-<sub>SQL · dbt · Python · Airflow · DuckDB</sub>
-
-[Code](https://github.com/mekala27-45/northstar) · [Dashboard](https://mekala27-45.github.io/northstar/) · [Results](https://github.com/mekala27-45/northstar/blob/main/RESULTS.md)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 05 / Frontdesk
-**Backend systems &amp; agent tools**
-
-Transaction-safe scheduling, durable webhook processing, and tenant isolation. A local concurrency test: **50 requests, one booking**.
-
-<sub>FastAPI · PostgreSQL · Next.js · Docker</sub>
-
-[Code](https://github.com/mekala27-45/frontdesk) · [Static explorer](https://mekala27-45.github.io/frontdesk/) · [Reliability evidence](https://github.com/mekala27-45/frontdesk/blob/main/RESULTS.md)
-
-</td>
-<td width="50%" valign="top">
-
-### 06 / Readout
-**Experimentation &amp; statistics**
-
-Frozen experiment designs, deterministic assignment, and sequential analysis, with calibration checked against **1,000 simulated null experiments**.
-
-<sub>Python · SciPy · statsmodels · PostgreSQL</sub>
-
-[Code](https://github.com/mekala27-45/readout) · [Experiment explorer](https://mekala27-45.github.io/readout/experiments/) · [Statistical evidence](https://github.com/mekala27-45/readout/blob/main/RESULTS.md)
-
-</td>
-</tr>
-</table>
-
-## How I build
-
-**Evaluate the system.** Keep held-out tests, baselines, and failure analysis close to the implementation.
-
-**Make the data trustworthy.** Validate contracts, preserve lineage, and check that offline and serving behavior agree.
-
-**Engineer for failure.** Test concurrency, retries, isolation, and recovery. Leave evidence another engineer can inspect.
+- [Fifty requests for one appointment](https://mekala27-45.github.io/writing/preventing-double-bookings) · How I tested double bookings and caught a conflict between different time slots.
+- [What a passing score can hide](https://mekala27-45.github.io/writing/when-coding-agents-pass) · Why I checked the tool calls in 70 successful coding runs.
 
 <details>
-<summary><strong>More work to explore</strong></summary>
+<summary>More projects in data engineering, forecasting and experimentation</summary>
 
-<br />
-
-- **[Pricepoint](https://github.com/mekala27-45/pricepoint)**: price elasticity, temporal backtesting, promotion gates, and monitored serving.
-- **[Cityflow](https://github.com/mekala27-45/cityflow)**: analytics engineering and a browser-queryable warehouse, with a clearly documented synthetic-data backend.
-- **[Ledger](https://github.com/mekala27-45/ledger)**: banking analytics, risk models, and validation reports for a fictional retail bank.
-- **[Groundwork](https://github.com/mekala27-45/groundwork)**: document retrieval with source citations, citation checks, and adversarial evaluations.
-- **[Edge Vision](https://github.com/mekala27-45/edge-vision)**: quantized computer vision running in the browser.
-- **[NanoGPT Lab](https://github.com/mekala27-45/nanogpt-lab)**: a small transformer implementation with documented ablations.
-- **[All repositories](https://github.com/mekala27-45?tab=repositories)**: the full collection.
+- [Friction](https://github.com/mekala27-45/friction) compares two data pipelines using synthetic payments and logins.
+- [Pricepoint](https://github.com/mekala27-45/pricepoint) tests a retail demand forecast against a simple baseline.
+- [Readout](https://github.com/mekala27-45/readout) simulates how daily checks affect false positives in A/B tests.
 
 </details>
 
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/mekala27-45?tab=repositories"><img src="https://github-readme-stats.shion.dev/api?username=mekala27-45&amp;theme=gotham&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false" alt="GitHub public repository statistics for Ajay Mekala" width="440" /></a>
-  <a href="https://github.com/mekala27-45?tab=repositories"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mekala27-45&amp;theme=gotham&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false&amp;layout=compact" alt="Languages used across Ajay Mekala's public repositories" width="290" /></a>
-</p>
-
 ---
 
-<p align="center">
-  <strong>Building something in AI, data, or software?</strong><br />
-  I am open to engineering opportunities where rigorous evaluation and reliable systems matter.<br /><br />
-  <a href="https://www.linkedin.com/in/ajaymekala/">Connect on LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:mekalaajayk@gmail.com">mekalaajayk@gmail.com</a>
-</p>
-
-<!-- Technology and social badges generated with GPRM: https://gprm.itsvg.in/ -->
+**New Jersey, USA** · MS in Data Science, Montclair State University  
+Open to opportunities in software, data, analytics and AI. [Get in touch](mailto:mekalaajayk@gmail.com)
