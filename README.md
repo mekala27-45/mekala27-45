@@ -56,11 +56,15 @@ Previously worked at Walmart and Tech Mahindra.
 
 **[Compare agents in Trajectory](https://mekala27-45.github.io/trajectory/reliability/)** · Pick two runs on matching tasks, check the change in outcomes and replay a failure.
 
+**[MCP Retry Lab](https://mekala27-45.github.io/mcp-retry-lab/)** · A booking goes through but the confirmation disappears. Replay the retry and compare the rows left in the database. [Install the Python package](https://github.com/mekala27-45/mcp-retry-lab/releases/tag/v0.1.0)
+
+**[Check AI-generated SQL in Northstar](https://mekala27-45.github.io/northstar/sql-check/)** · See why a query that gets the total right for one order undercounts two equal payments.
+
 ## Case studies
 
 - [How Feast turned 90% into 45%](https://mekala27-45.github.io/writing/feast-missing-values) · A monitor missed a nearly empty feature.
 - [One retry for two callers](https://mekala27-45.github.io/writing/mcp-handshake-retry) · Two Python requests shared a failed connection. What should happen next?
-- [Two totals on one receipt](https://mekala27-45.github.io/writing/pagebound-receipt-totals) · The number beside TOTAL and the next number in reading order differed by 5,000 IDR.
+- [Two totals on one receipt](https://mekala27-45.github.io/writing/pagebound-receipt-totals#receipt-review) · The number beside TOTAL and the next number in reading order differed by 5,000 IDR.
 
 [All engineering notes](https://mekala27-45.github.io/writing) · [Pagebound work in progress](https://github.com/mekala27-45/pagebound/pull/1)
 
