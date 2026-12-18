@@ -71,6 +71,8 @@ Previously worked at Walmart and Tech Mahindra.
 
 **[Check AI-generated SQL in Northstar](https://mekala27-45.github.io/northstar/sql-check/)** · See why a query that gets the total right for one order undercounts two equal payments.
 
+**[DataTrust SQL](https://github.com/mekala27-45/datatrust-sql)** · A $100 sale with two refunds leaves $75. One query reports $175. [Trace the extra $100](https://mekala27-45.github.io/datatrust-sql/) and compare four queries across nine test cases.
+
 ## Case studies
 
 - [How Feast turned 90% into 45%](https://mekala27-45.github.io/writing/feast-missing-values) · A monitor missed a nearly empty feature.
