@@ -1,6 +1,6 @@
 # Open source contributions
 
-**20 pull requests merged across 15 external repositories** · December 2026
+**21 pull requests merged across 16 external repositories** · December 2026
 
 I like investigating bugs that leave the output looking plausible. In Feast, a dashboard could show 45% missing data when a feature was 90% empty. In XGBoost, a classifier could finish training with the wrong objective.
 
@@ -21,6 +21,7 @@ I like investigating bugs that leave the output looking plausible. In Feast, a d
 
 | Pull request | What changed |
 | --- | --- |
+| [Nixtla utilsforecast #359](https://github.com/Nixtla/utilsforecast/pull/359) | Kept forecast steps aligned when an observation was missing. If step 2 has no result, steps 3 and 4 keep their original numbers. |
 | [Uber CausalML #1104](https://github.com/uber/causalml/pull/1104) | Rescaled bootstrap estimates for two uplift metrics. In simulations, coverage of 95% intervals rose from 61% to 94%. |
 | [aeon #4151](https://github.com/aeon-toolkit/aeon/pull/4151) | Preserved fractional results when the Yeo–Johnson transform receives integer time series. |
 | [Category Encoders #596](https://github.com/scikit-learn-contrib/category_encoders/pull/596) | Made Gray encoding respect the order of pandas categories so adjacent levels differ by one bit. |
