@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "refresh": "node snapshot.mjs && npm run build && npm test",
     "build": "node render.mjs",
     "test": "node --test test.mjs"
   },
