@@ -1,0 +1,84 @@
+{
+  "login": "mekala27-45",
+  "name": "Ajay Mekala",
+  "role": "Software engineer building AI and data systems",
+  "location": "New Jersey, USA",
+  "log": [
+    ["0f0440b", "profile", "List 98 skills with project examples", "Dec 19"],
+    [
+      "5bc753d",
+      "drift-psi",
+      "Read UTF-8 input from Windows PowerShell",
+      "Dec 19"
+    ],
+    [
+      "2af07a4",
+      "stream-recovery",
+      "Test crash recovery and late payments",
+      "Dec 18"
+    ],
+    [
+      "39e6c3e",
+      "trajectory",
+      "Compare coding agents on matched tasks",
+      "Dec 18"
+    ],
+    [
+      "114d3b0",
+      "northstar",
+      "Check generated SQL against payment totals",
+      "Dec 18"
+    ],
+    ["cfeae93", "hardcase", "Evaluate retrieval on held-out queries", "Nov 14"]
+  ],
+  "stack": [
+    ["Python", "Python"],
+    ["TypeScript", "Typescript"],
+    ["JavaScript", "Javascript"],
+    ["Next.js", "Nextdotjs"],
+    ["Node.js", "Nodedotjs"],
+    ["FastAPI", "Fastapi"],
+    [".NET", "Dotnet"],
+    ["Rust", "Rust"],
+    ["PyTorch", "Pytorch"],
+    ["pandas", "Pandas"],
+    ["PostgreSQL", "Postgresql"],
+    ["Spark", "Apachespark"],
+    ["Kafka", "Apachekafka"],
+    ["dbt", "Dbt"],
+    ["Docker", "Docker"],
+    ["Git", "Git"]
+  ],
+  "projects": [
+    [
+      "trajectory",
+      "Compare coding agents on the same tasks and replay the failures.",
+      "Python",
+      ["LLM evaluation", "OpenTelemetry"]
+    ],
+    [
+      "hardcase",
+      "Compare retrieval models on 300 held-out scientific queries.",
+      "Python",
+      ["Search", "ONNX", "INT8"]
+    ],
+    [
+      "frontdesk",
+      "Replay booking requests and check that retries create one appointment.",
+      "Python",
+      ["FastAPI", "PostgreSQL", "Next.js"]
+    ],
+    [
+      "northstar",
+      "Explore 99,433 orders and check how refunds affect revenue.",
+      "HTML",
+      ["SQL", "DuckDB", "dbt"]
+    ]
+  ],
+  "links": [
+    ["Portfolio", "https://mekala27-45.github.io/"],
+    ["GitHub", "https://github.com/mekala27-45"],
+    ["LinkedIn", "https://www.linkedin.com/in/ajaymekala/"],
+    ["Email", "mailto:mekalaajayk@gmail.com"]
+  ]
+}

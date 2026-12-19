@@ -1,0 +1,108 @@
+// Read only anonymous public data. Never publish API responses or account tokens.
+import { readFileSync, writeFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+import assert from "node:assert/strict";
+const { login, projects } = JSON.parse(
+  readFileSync(new URL("./config.json", import.meta.url)),
+);
+
+export function calendar(html) {
+  const counts = new Map(
+    [
+      ...html.matchAll(
+        /for="(contribution-day-component-[\d-]+)"[^>]*>(No|[\d,]+) contributions? on /g,
+      ),
+    ].map(([, id, n]) => [id, n === "No" ? 0 : Number(n.replaceAll(",", ""))]),
+  );
+  const days = [
+    ...html.matchAll(
+      /data-date="([\d-]+)"\s+id="(contribution-day-component-[\d-]+)"\s+data-level="([0-4])"/g,
+    ),
+  ]
+    .map(([, date, id, level]) => [date, counts.get(id), +level])
+    .sort();
+  assert(days.length >= 365 && days.length <= 371);
+  for (const [i, [date, n, level]] of days.entries()) {
+    assert(Number.isInteger(n) && (n === 0) === (level === 0));
+    if (i)
+      assert.equal(Date.parse(date) - Date.parse(days[i - 1][0]), 86400000);
+  }
+  const total = html.match(/([\d,]+)\s+contributions?\s+in the last year/);
+  assert.equal(
+    days.reduce((sum, d) => sum + d[1], 0),
+    Number(total[1].replaceAll(",", "")),
+  );
+  return days;
+}
+
+export async function collect(read) {
+  const days = calendar(
+    await read(
+      "calendar",
+      "https://github.com/users/" + login + "/contributions",
+    ),
+  );
+  const api = async (key, path) =>
+    JSON.parse(await read(key, "https://api.github.com/" + path));
+  const stats = {};
+  for (const [key, type] of [
+    ["Commits", "commits"],
+    ["PRs", "issues"],
+    ["Issues", "issues"],
+  ]) {
+    const filter =
+      key === "PRs" ? "+is:pr" : key === "Issues" ? "+is:issue" : "";
+    const r = await api(
+      key.toLowerCase(),
+      "search/" +
+        type +
+        "?q=author:" +
+        login +
+        filter +
+        "+is:public&per_page=1",
+    );
+    assert(!r.incomplete_results && Number.isInteger(r.total_count));
+    stats[key] = r.total_count;
+  }
+  const repos = new Map();
+  for (let page = 1; page <= 10; page++) {
+    const batch = await api(
+      "repos" + page,
+      "users/" +
+        login +
+        "/repos?per_page=100&type=owner&sort=pushed&page=" +
+        page,
+    );
+    for (const r of batch)
+      if (!r.fork && !r.private && r.owner.login === login)
+        repos.set(r.name, r);
+    if (batch.length < 100) break;
+    assert(page < 10, "Unexpected repository count");
+  }
+  stats.Stars = [...repos.values()].reduce((s, r) => s + r.stargazers_count, 0);
+  stats.Repos = repos.size;
+  const languages = {};
+  for (const [name] of projects) {
+    assert(repos.has(name));
+    languages[name] = await api(
+      name,
+      "repos/" + login + "/" + name + "/languages",
+    );
+  }
+  return { stats, languages, days };
+}
+
+if (
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(process.argv[1]).href
+) {
+  const data = await collect(async (_, url) => {
+    const r = await fetch(url, { signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw Error("Stopped at HTTP " + r.status);
+    return r.text();
+  });
+  writeFileSync(
+    new URL("./snapshot.json", import.meta.url),
+    JSON.stringify(data) + "\n",
+  );
+}
