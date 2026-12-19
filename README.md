@@ -12,6 +12,15 @@ I build full-stack applications and AI systems. My work ranges from training tra
 
 Previously worked at Walmart and Tech Mahindra.
 
+## Skills
+
+- **Software engineering** · [Python, FastAPI, TypeScript and Next.js](https://github.com/mekala27-45/frontdesk), PostgreSQL, Node.js
+- **AI and machine learning** · [PyTorch and transformers](https://github.com/mekala27-45/nanogpt-lab), retrieval, [agent evaluation](https://github.com/mekala27-45/trajectory), computer vision, ONNX
+- **Data engineering** · SQL, dbt, PySpark, [Kafka and Flink](https://github.com/mekala27-45/stream-recovery), data quality testing
+- **Data science and analytics** · [A/B testing and CUPED](https://github.com/mekala27-45/readout), forecasting, DuckDB, [dashboards](https://github.com/mekala27-45/northstar)
+- **Security and networking** · [MCP access controls](https://github.com/mekala27-45/mcp-llm-gateway), [DNS, TCP, TLS and HTTP diagnostics](https://github.com/mekala27-45/hopmark)
+- **Infrastructure and reliability** · Docker, GitHub Actions, pytest, [distributed tracing with OpenTelemetry](https://github.com/mekala27-45/tracepath)
+
 ## Explore my work
 
 | Area | Start here |
