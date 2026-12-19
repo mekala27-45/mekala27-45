@@ -61,7 +61,12 @@ export async function collect(read) {
         filter +
         "+is:public&per_page=1",
     );
-    assert(!r.incomplete_results && Number.isInteger(r.total_count));
+    assert(
+      r.incomplete_results === false &&
+        Number.isSafeInteger(r.total_count) &&
+        r.total_count >= 0,
+      "Incomplete or invalid search result for " + key,
+    );
     stats[key] = r.total_count;
   }
   const repos = new Map();
@@ -73,9 +78,15 @@ export async function collect(read) {
         "/repos?per_page=100&type=owner&sort=pushed&page=" +
         page,
     );
-    for (const r of batch)
-      if (!r.fork && !r.private && r.owner.login === login)
-        repos.set(r.name, r);
+    for (const r of batch) {
+      if (r.fork || r.private || r.owner.login !== login) continue;
+      assert(!repos.has(r.name), "Duplicate repository " + r.name);
+      assert(
+        Number.isSafeInteger(r.stargazers_count) && r.stargazers_count >= 0,
+        "Invalid star count for " + r.name,
+      );
+      repos.set(r.name, r);
+    }
     if (batch.length < 100) break;
     assert(page < 10, "Unexpected repository count");
   }
@@ -84,25 +95,43 @@ export async function collect(read) {
   const languages = {};
   for (const [name] of projects) {
     assert(repos.has(name));
-    languages[name] = await api(
+    const bytes = await api(
       name,
       "repos/" + login + "/" + name + "/languages",
     );
+    assert(
+      bytes &&
+        typeof bytes === "object" &&
+        !Array.isArray(bytes) &&
+        Object.keys(bytes).length > 0 &&
+        Object.values(bytes).every((n) => Number.isSafeInteger(n) && n > 0),
+      "Missing or invalid language bytes for " + name,
+    );
+    languages[name] = bytes;
   }
   return { stats, languages, days };
+}
+
+export async function refresh(
+  read,
+  target = new URL("./snapshot.json", import.meta.url),
+) {
+  const prior = JSON.parse(readFileSync(target, "utf8"));
+  const data = await collect(read);
+  assert(
+    data.days.at(-1)[0] >= prior.days.at(-1)[0],
+    "Calendar predates the saved snapshot",
+  );
+  writeFileSync(target, JSON.stringify(data) + "\n");
 }
 
 if (
   process.argv[1] &&
   import.meta.url === pathToFileURL(process.argv[1]).href
 ) {
-  const data = await collect(async (_, url) => {
+  await refresh(async (_, url) => {
     const r = await fetch(url, { signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw Error("Stopped at HTTP " + r.status);
     return r.text();
   });
-  writeFileSync(
-    new URL("./snapshot.json", import.meta.url),
-    JSON.stringify(data) + "\n",
-  );
 }
