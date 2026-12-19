@@ -1,18 +1,26 @@
-<a href="https://mekala27-45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/header-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/header-light.svg" width="100%" alt="Ajay Mekala | Software, Data and AI"></picture></a>
+<!-- profile-cards -->
+<a href="https://mekala27-45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hero-dark.svg"><img src="./profile/cards/hero-light.svg" width="100%" alt="Ajay Mekala | Software engineer building AI and data systems | New Jersey, USA"></picture></a>
 
-<p align="center">
-  <strong><a href="https://mekala27-45.github.io/">Portfolio</a></strong> &nbsp; · &nbsp;
-  <a href="https://mekala27-45.github.io/contributions">Open source</a> &nbsp; · &nbsp;
-  <a href="https://mekala27-45.github.io/writing">Case studies</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/ajaymekala/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:mekalaajayk@gmail.com">Email</a>
-</p>
+<a href="https://mekala27-45.github.io/writing"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="About Ajay Mekala. Recent public work across six repositories."></picture></a>
 
-I build full-stack applications and AI systems. My work ranges from training transformers and running computer vision in a browser to securing agent tools and tracing network delays. I use data engineering and analytics to see where these systems fail and measure whether a fix helps.
+<a href="#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Python, TypeScript, JavaScript, Next.js, Node.js, FastAPI, .NET, Rust, PyTorch, pandas, PostgreSQL, Spark, Kafka, dbt, Docker, Git"></picture></a>
 
-Previously worked at Walmart and Tech Mahindra.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Public GitHub totals on 2026-12-19. Commits 2855, PRs 295, Issues 42, Stars 1, Repos 68"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Code bytes across four featured repositories. HTML 50%, Python 36%, TypeScript 9%, Jupyter Notebook 2%, Other 3%"></picture>
 
-## Skills
+<a href="https://github.com/mekala27-45#year-list-container"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/activity-dark.svg"><img src="./profile/cards/activity-light.svg" width="100%" alt="3,620 contributions 2025-12-14 / 2026-12-19. 17 days current streak Dec 3 - Dec 19. 17 days longest streak Dec 3 - Dec 19"></picture></a>
+
+<a href="https://github.com/mekala27-45/mekala27-45/blob/main/PROJECTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img src="./profile/cards/projects-light.svg" width="100%" alt="Selected projects"></picture></a>
+
+<a href="https://github.com/mekala27-45/trajectory"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/trajectory-dark.svg"><img src="./profile/cards/trajectory-light.svg" width="49%" alt="trajectory. Compare coding agents on the same tasks and replay the failures. Python, LLM evaluation, OpenTelemetry"></picture></a> <a href="https://github.com/mekala27-45/hardcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hardcase-dark.svg"><img src="./profile/cards/hardcase-light.svg" width="49%" alt="hardcase. Compare retrieval models on 300 held-out scientific queries. Python, Search, ONNX, INT8"></picture></a>
+
+<a href="https://github.com/mekala27-45/frontdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/frontdesk-dark.svg"><img src="./profile/cards/frontdesk-light.svg" width="49%" alt="frontdesk. Replay booking requests and check that retries create one appointment. Python, FastAPI, PostgreSQL, Next.js"></picture></a> <a href="https://github.com/mekala27-45/northstar"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/northstar-dark.svg"><img src="./profile/cards/northstar-light.svg" width="49%" alt="northstar. Explore 99,433 orders and check how refunds affect revenue. HTML, SQL, DuckDB, dbt"></picture></a>
+
+<p align="center"><a href="https://mekala27-45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/portfolio-dark.svg"><img src="./profile/cards/portfolio-light.svg" width="23%" alt="Portfolio"></picture></a> <a href="https://github.com/mekala27-45"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/github-dark.svg"><img src="./profile/cards/github-light.svg" width="23%" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/ajaymekala/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/linkedin-dark.svg"><img src="./profile/cards/linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a> <a href="mailto:mekalaajayk@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/email-dark.svg"><img src="./profile/cards/email-light.svg" width="23%" alt="Email"></picture></a></p>
+<!-- /profile-cards -->
+
+<a name="skills"></a>
+<details>
+<summary><strong>Skills</strong> · 98 skills across 13 areas</summary>
 
 | Area | Skills and tools |
 | --- | --- |
@@ -30,18 +38,10 @@ Previously worked at Walmart and Tech Mahindra.
 | **Test automation** | `pytest` `xUnit` `Test frameworks` `Verification utilities` `Execution monitoring` `CI/CD pipelines` `Software development lifecycle` |
 | **Diagnostics** | `System-level debugging` `Failure analysis` `Performance testing` `Reliability testing` `Security validation` |
 
-## Explore my work
+</details>
 
-| Area | Start here |
-| --- | --- |
-| AI, machine learning and deep learning | [Compare coding agents](https://mekala27-45.github.io/trajectory/reliability/) · [Inside a transformer](https://github.com/mekala27-45/nanogpt-lab) · [Computer vision in the browser](https://github.com/mekala27-45/edge-vision) |
-| Full-stack software and automation | [Review a support case](https://github.com/mekala27-45/handoff) · [Replay a booking retry](https://mekala27-45.github.io/mcp-retry-lab/) |
-| Security and networking | [Check an agent's permissions](https://github.com/mekala27-45/mcp-llm-gateway) · [Find a network slowdown](https://mekala27-45.github.io/hopmark/) |
-| Data engineering and analytics | [Compare data pipelines](https://github.com/mekala27-45/friction) · [Explore 99,433 orders](https://mekala27-45.github.io/northstar/) |
-
-[All projects by skill and recent builds](https://github.com/mekala27-45/mekala27-45/blob/main/PROJECTS.md)
-
-## Open source
+<details>
+<summary><strong>Open source</strong> · 20 selected merges across 15 repositories</summary>
 
 **[20 merged pull requests in 15 external repositories](https://github.com/mekala27-45/mekala27-45/blob/main/CONTRIBUTIONS.md)** · [Filter by topic](https://mekala27-45.github.io/contributions) · December 2026
 
@@ -76,10 +76,27 @@ Previously worked at Walmart and Tech Mahindra.
 
 </details>
 
-## Projects you can try
+</details>
 
-<a href="https://mekala27-45.github.io/frontdesk/evidence/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/frontdesk-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/frontdesk-light.svg" width="49%" alt="Frontdesk. In a local test, 50 concurrent requests produced one booking."></picture></a> <a href="https://mekala27-45.github.io/northstar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/northstar-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/northstar-light.svg" width="49%" alt="Northstar. Explore 99,433 Olist orders in a sales dashboard."></picture></a>
-<a href="https://mekala27-45.github.io/hardcase/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/hardcase-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/hardcase-light.svg" width="49%" alt="Hardcase. Compare scientific search models tested on 300 held-out queries."></picture></a> <a href="https://mekala27-45.github.io/trajectory/reliability/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/trajectory-dark.svg"><img src="https://raw.githubusercontent.com/mekala27-45/mekala27-45/main/profile/trajectory-light.svg" width="49%" alt="Trajectory. Explore 120 coding agent runs across five models and twelve tasks."></picture></a>
+<details>
+<summary><strong>Explore my work</strong> · Project demos, case studies and background</summary>
+
+I build full-stack applications and AI systems. My work ranges from training transformers and running computer vision in a browser to securing agent tools and tracing network delays. I use data engineering and analytics to see where these systems fail and measure whether a fix helps.
+
+Previously worked at Walmart and Tech Mahindra.
+
+## Explore my work
+
+| Area | Start here |
+| --- | --- |
+| AI, machine learning and deep learning | [Compare coding agents](https://mekala27-45.github.io/trajectory/reliability/) · [Inside a transformer](https://github.com/mekala27-45/nanogpt-lab) · [Computer vision in the browser](https://github.com/mekala27-45/edge-vision) |
+| Full-stack software and automation | [Review a support case](https://github.com/mekala27-45/handoff) · [Replay a booking retry](https://mekala27-45.github.io/mcp-retry-lab/) |
+| Security and networking | [Check an agent's permissions](https://github.com/mekala27-45/mcp-llm-gateway) · [Find a network slowdown](https://mekala27-45.github.io/hopmark/) |
+| Data engineering and analytics | [Compare data pipelines](https://github.com/mekala27-45/friction) · [Explore 99,433 orders](https://mekala27-45.github.io/northstar/) |
+
+[All projects by skill and recent builds](https://github.com/mekala27-45/mekala27-45/blob/main/PROJECTS.md)
+
+## Projects you can try
 
 **Source code** &nbsp; [Frontdesk](https://github.com/mekala27-45/frontdesk) · [Northstar](https://github.com/mekala27-45/northstar) · [Hardcase](https://github.com/mekala27-45/hardcase) · [Trajectory](https://github.com/mekala27-45/trajectory)
 
@@ -110,5 +127,11 @@ Previously worked at Walmart and Tech Mahindra.
 
 ---
 
-**New Jersey, USA** · MS in Data Science, Montclair State University  
+**New Jersey, USA** · MS in Data Science, Montclair State University<br>
 Open to opportunities in software, data, analytics and AI. [Get in touch](mailto:mekalaajayk@gmail.com)
+
+</details>
+
+<!-- profile-footer -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><img src="./profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture>
+<!-- /profile-footer -->

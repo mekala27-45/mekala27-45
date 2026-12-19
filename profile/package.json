@@ -1,0 +1,15 @@
+{
+  "name": "ajay-profile-cards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node render.mjs",
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.5",
+    "sharp": "0.34.5",
+    "simple-icons": "15.18.0",
+    "subset-font": "2.4.0"
+  }
+}
