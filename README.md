@@ -14,12 +14,21 @@ Previously worked at Walmart and Tech Mahindra.
 
 ## Skills
 
-- **Software engineering** · [Python, FastAPI, TypeScript and Next.js](https://github.com/mekala27-45/frontdesk), PostgreSQL, Node.js
-- **AI and machine learning** · [PyTorch and transformers](https://github.com/mekala27-45/nanogpt-lab), retrieval, [agent evaluation](https://github.com/mekala27-45/trajectory), computer vision, ONNX
-- **Data engineering** · SQL, dbt, PySpark, [Kafka and Flink](https://github.com/mekala27-45/stream-recovery), data quality testing
-- **Data science and analytics** · [A/B testing and CUPED](https://github.com/mekala27-45/readout), forecasting, DuckDB, [dashboards](https://github.com/mekala27-45/northstar)
-- **Security and networking** · [MCP access controls](https://github.com/mekala27-45/mcp-llm-gateway), [DNS, TCP, TLS and HTTP diagnostics](https://github.com/mekala27-45/hopmark)
-- **Infrastructure and reliability** · Docker, GitHub Actions, pytest, [distributed tracing with OpenTelemetry](https://github.com/mekala27-45/tracepath)
+| Area | Skills and tools |
+| --- | --- |
+| **Languages** | `Python` `SQL` `TypeScript` `JavaScript` `C#` `C++` [`Rust`](https://github.com/mekala27-45/xdp-watch) |
+| **Web and APIs** | [`FastAPI`](https://github.com/mekala27-45/frontdesk) `Pydantic` `Next.js` `Node.js` `Streamlit` `.NET` `ASP.NET Core` `Entity Framework Core` `REST APIs` |
+| **AI and deep learning** | [`PyTorch`](https://github.com/mekala27-45/nanogpt-lab) `Transformers` `Fine-tuning` `Knowledge distillation` `Quantization` `ONNX` [`Computer vision`](https://github.com/mekala27-45/edge-vision) `Information retrieval` [`RAG`](https://github.com/mekala27-45/grounded-rag) [`Agent evaluation`](https://github.com/mekala27-45/trajectory) [`MCP access controls`](https://github.com/mekala27-45/mcp-llm-gateway) |
+| **Machine learning** | `Feature engineering` `LightGBM` `XGBoost` [`Forecasting`](https://github.com/mekala27-45/pricepoint) `Cross-validation` `Drift detection` `MLflow` |
+| **Data engineering** | [`PySpark`](https://github.com/mekala27-45/friction) `Databricks` `dbt` [`Kafka`](https://github.com/mekala27-45/stream-recovery) [`Flink`](https://github.com/mekala27-45/stream-recovery) `Parquet` `Data quality testing` |
+| **Databases and analytics** | `PostgreSQL` `SQL Server` `SQLite` `DuckDB` `Snowflake` `pandas` `Polars` [`A/B testing`](https://github.com/mekala27-45/readout) `CUPED` `Tableau` `Power BI` [`Dashboards`](https://github.com/mekala27-45/northstar) |
+| **Infrastructure** | `Git` `Docker` `GitHub Actions` `Terraform` `Azure App Service` [`OpenTelemetry`](https://github.com/mekala27-45/tracepath) `Distributed tracing` |
+| **Linux and embedded systems** | `Linux administration` `Ubuntu` `Debian` `CentOS` `Enterprise Linux` `Virtualization` `Embedded systems` `Firmware validation` |
+| **Hardware** | `SoC architecture` `BlueField SoC architecture` `SmartNIC concepts` `Data processing units (DPUs)` `Hardware-software interaction` |
+| **Networking** | `Layer 2-4 protocols` `DNS` `TCP` `UDP` `TLS` `HTTP` [`Network latency analysis`](https://github.com/mekala27-45/hopmark) |
+| **Verification** | `Verification plans` `Functional coverage` `Code coverage` `Assertion-based verification` `Regression testing` `Non-functional testing` |
+| **Test automation** | `pytest` `xUnit` `Test frameworks` `Verification utilities` `Execution monitoring` `CI/CD pipelines` `Software development lifecycle` |
+| **Diagnostics** | `System-level debugging` `Failure analysis` `Performance testing` `Reliability testing` `Security validation` |
 
 ## Explore my work
 
