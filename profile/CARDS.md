@@ -6,7 +6,9 @@ From this directory with Node.js 22 or later, run `npm ci`, `npm run build` and 
 
 ## Refreshing the numbers
 
-Run `node snapshot.mjs` before building to refresh from the public GitHub calendar and REST API. Review the changes on a branch. No schedule, token or write permission is needed. A failed fetch leaves the previous snapshot in place.
+After `npm ci`, run `npm run refresh` on a branch to fetch public GitHub data, rebuild both themes and run the tests. Review the diff before publishing. The command needs no token and does not schedule updates or push changes.
+
+A failed request, an older calendar, incomplete search results, duplicate owned repositories, invalid star counts or missing language data stops collection before the saved snapshot changes. Build and test steps run after the snapshot is saved.
 
 - Commit counts come from public commit search by author. PRs and issues count authored public items across states. Search indexing can lag. Stars and repository counts cover owned public non-forks. Tower heights use a logarithmic scale.
 - The calendar covers GitHub's displayed weeks, including partial boundary weeks. Each streak counts consecutive nonempty days. The current streak ends on the final displayed day. The date on a card follows GitHub's UTC snapshot, which may be a day ahead of local time.
