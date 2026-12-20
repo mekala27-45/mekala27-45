@@ -18,6 +18,8 @@
 <p align="center"><a href="https://mekala27-45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/portfolio-dark.svg"><img src="./profile/cards/portfolio-light.svg" width="23%" alt="Portfolio"></picture></a> <a href="https://github.com/mekala27-45"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/github-dark.svg"><img src="./profile/cards/github-light.svg" width="23%" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/ajaymekala/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/linkedin-dark.svg"><img src="./profile/cards/linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a> <a href="mailto:mekalaajayk@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/email-dark.svg"><img src="./profile/cards/email-light.svg" width="23%" alt="Email"></picture></a></p>
 <!-- /profile-cards -->
 
+**[Browse the live demos](https://mekala27-45.github.io/#experiments)** · [Trace an agent error](https://mekala27-45.github.io/trajectory/agents/) · [Check a sales total](https://mekala27-45.github.io/sheetwise/) · [Review a Rust patch](https://mekala27-45.github.io/repopilot/)
+
 <a name="skills"></a>
 <details>
 <summary><strong>Skills</strong> · 98 skills across 13 areas</summary>

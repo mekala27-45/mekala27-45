@@ -2,24 +2,29 @@
 
 [Profile](https://github.com/mekala27-45) · [Live portfolio](https://mekala27-45.github.io/) · [Open-source contributions](CONTRIBUTIONS.md)
 
-[Daily builds](#build-log) · [Standalone projects](#standalone-projects)
+[Browse the live demos](https://mekala27-45.github.io/#experiments) · [Daily builds](#build-log) · [Standalone projects](#standalone-projects)
 
 ## Choose a problem
 
 | Area | Question | Code and evidence |
 | --- | --- | --- |
-| Applied AI and agents | Which tasks stop working when I switch coding agents? | [Trajectory](https://github.com/mekala27-45/trajectory) · [Compare two runs](https://mekala27-45.github.io/trajectory/reliability/) |
+| Applied AI and agents | Which tasks stop working when I switch coding agents? | [Trajectory](https://github.com/mekala27-45/trajectory) · [Compare two runs](https://mekala27-45.github.io/trajectory/reliability/) · [Trace an agent error](https://mekala27-45.github.io/trajectory/agents/) |
 | Machine learning and search | Does fine-tuning rank relevant papers higher across 300 held-out queries? | [Hardcase](https://github.com/mekala27-45/hardcase) · [Try search](https://mekala27-45.github.io/hardcase/) |
 | Deep learning | What changes when a decoder reuses previously computed keys and values? | [NanoGPT Lab](https://github.com/mekala27-45/nanogpt-lab) |
 | Computer vision | Can a browser classify a photo without uploading it? | [EdgeVision](https://github.com/mekala27-45/edge-vision) |
 | Multimodal search | When does a screenshot point to the wrong bug report? | [FrameFind](https://github.com/mekala27-45/engineering-lab/tree/6eb1afc8049849b710a0a37850069e10e1f23548/projects/2026-12-19-framefind) · [Triage](https://mekala27-45.github.io/engineering-lab/2026-12-19-framefind/) · [30,000 tickets](https://mekala27-45.github.io/engineering-lab/2026-12-19-framefind/scale.html) · [Case study](https://mekala27-45.github.io/writing/framefind-screenshot-search) |
 | Full-stack software | How can a support agent review evidence before approving an action? | [Handoff](https://github.com/mekala27-45/handoff) |
+| Developer tools | Which lines support a proposed Rust test, and what happens if I apply it before approval? | [RepoPilot](https://github.com/mekala27-45/repopilot) · [Review a patch](https://mekala27-45.github.io/repopilot/) |
+| Scheduling | When does the old time slot reopen during a reschedule? | [Bookline](https://github.com/mekala27-45/bookline) · [Move an appointment](https://mekala27-45.github.io/bookline/) |
+| Meeting review | Who owns a task when two people promise the same report on different dates? | [ActionLedger](https://github.com/mekala27-45/actionledger) · [Check the transcript](https://mekala27-45.github.io/actionledger/) |
 | Application security | How do tool permissions and redaction work when an agent streams a response? | [MCP and LLM Gateway](https://github.com/mekala27-45/mcp-llm-gateway) · [Skillgate](https://github.com/mekala27-45/skillgate) |
 | Network security | How can an AI agent's outbound requests stay within an approved policy? | [Egress Guard](https://github.com/mekala27-45/egress-guard) · [Example policy](https://github.com/mekala27-45/egress-guard/blob/5d6e37ded005721442d82654b7d90ee419cf358b/policies/strict.json) |
 | Networking and monitoring | Which DNS, TCP, TLS and HTTP delays slip past a fixed latency rule? | [Hopmark](https://github.com/mekala27-45/hopmark) · [Replay an incident](https://mekala27-45.github.io/hopmark/) |
 | Data engineering | Do two pipelines agree after duplicate and late events? | [Friction](https://github.com/mekala27-45/friction) |
 | Stream processing | Why can a restart count a $25 payment twice? | [StreamRecovery](https://github.com/mekala27-45/stream-recovery) · [Replay a crash](https://mekala27-45.github.io/stream-recovery/) · [Kafka and Flink test](https://github.com/mekala27-45/stream-recovery/actions/runs/50355436184) |
 | SQL and data quality | Why does a $100 sale with two refunds show $175 in net revenue instead of $75? | [DataTrust SQL](https://github.com/mekala27-45/datatrust-sql) · [Compare four queries](https://github.com/mekala27-45/datatrust-sql/blob/8dfbc5dcbc2fa5279c7bca0bfffe23ae03f4493d/docs/report.json) |
+| Metric definitions | Does a top-two ranking change the denominator for revenue share? | [MetricQuery](https://github.com/mekala27-45/metricquery) · [Inspect the SQL](https://mekala27-45.github.io/metricquery/) |
+| Spreadsheet analysis | Which orders make up the West region's $1,270 in sample sales? | [Sheetwise](https://github.com/mekala27-45/sheetwise) · [Trace the cells](https://mekala27-45.github.io/sheetwise/) |
 | Analytics and experimentation | When is it fair to compare delivery weeks or stop an experiment? | [Northstar](https://github.com/mekala27-45/northstar) · [Readout](https://github.com/mekala27-45/readout) |
 | Automation and reliability | How can a retry avoid booking the same appointment twice? | [MCP Retry Lab](https://github.com/mekala27-45/mcp-retry-lab) · [Replay a retry](https://mekala27-45.github.io/mcp-retry-lab/) |
 | Infrastructure and observability | Can a request succeed even when its trace disappears? | [Tracepath](https://github.com/mekala27-45/tracepath) |
