@@ -1,11 +1,21 @@
-<!-- profile-cards -->
-<a href="https://mekala27-45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hero-dark.svg"><img src="./profile/cards/hero-light.svg" width="100%" alt="Ajay Mekala | Software engineer building AI and data systems | New Jersey, USA"></picture></a>
+[![Ajay Mekala | Software engineer working on networking, verification, data and AI](./profile/engineering.svg)](https://mekala27-45.github.io/)
 
-## Software verification & networking
+**[Portfolio](https://mekala27-45.github.io/)** · [Projects](#selected-projects) · [Skills](#skills) · [Open source](#open-source) · [Writing](https://mekala27-45.github.io/writing) · [LinkedIn](https://www.linkedin.com/in/ajaymekala/)
 
-I build regression tests for Linux networking and distributed systems. My starting point is a requirement, a failure I can reproduce and an assertion that catches it.
+I build software for Linux networking, data systems and AI evaluation. I write tests that show exactly which packets, requests or model decisions changed.
 
-**[XDP Watch · Replay the packet decisions](https://github.com/mekala27-45/xdp-watch#compare-two-table-sizes)**
+## Selected projects
+
+| Project | Question | Try it |
+| --- | --- | --- |
+| [XDP Watch](https://github.com/mekala27-45/xdp-watch) · Rust | Can two rate limiters pass the same number of packets and disagree on which ones? | [Compare four packets](https://github.com/mekala27-45/xdp-watch#compare-two-table-sizes) |
+| [Trajectory](https://github.com/mekala27-45/trajectory) · Python | Which passing agent runs still made invalid calls? | [Trace a tool error](https://mekala27-45.github.io/trajectory/agents/) |
+| [Frontdesk](https://github.com/mekala27-45/frontdesk) · PostgreSQL | What happens when 50 requests compete for one appointment? | [Inspect the concurrency test](https://mekala27-45.github.io/frontdesk/evidence/) |
+| [Northstar](https://github.com/mekala27-45/northstar) · SQL | Is the latest week complete enough to compare sales? | [Explore orders](https://mekala27-45.github.io/northstar/) |
+
+**[Browse the live demos](https://mekala27-45.github.io/#experiments)** · [Trace an agent error](https://mekala27-45.github.io/trajectory/agents/) · [Check a sales total](https://mekala27-45.github.io/sheetwise/) · [Review a Rust patch](https://mekala27-45.github.io/repopilot/)
+
+### Networking and verification
 
 Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger table admitted flow B. At 1,000 ms, only the smaller table did. Checking each decision exposed a difference the totals hid. The Rust project uses offline replay and a loopback UDP relay.
 
@@ -16,28 +26,7 @@ Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger tab
 
 **Architecture study** · NVIDIA BlueField DPUs, SmartNIC packet paths, SR-IOV and hardware offload.
 
-<a href="https://mekala27-45.github.io/writing"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="About Ajay Mekala. Recent public work across six repositories."></picture></a>
-
-<a href="#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Python, TypeScript, JavaScript, Next.js, Node.js, FastAPI, .NET, Rust, PyTorch, pandas, PostgreSQL, Spark, Kafka, dbt, Docker, Git"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Public GitHub totals on 2026-12-19. Commits 2868, PRs 302, Issues 42, Stars 1, Repos 69"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Code bytes across four featured repositories. HTML 50%, Python 36%, TypeScript 9%, Jupyter Notebook 2%, Other 3%"></picture>
-
-<a href="https://github.com/mekala27-45#year-list-container"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/activity-dark.svg"><img src="./profile/cards/activity-light.svg" width="100%" alt="3,640 contributions 2025-12-14 / 2026-12-19. 17 days current streak Dec 3 - Dec 19. 17 days longest streak Dec 3 - Dec 19"></picture></a>
-
-<a href="https://github.com/mekala27-45/mekala27-45/blob/main/PROJECTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img src="./profile/cards/projects-light.svg" width="100%" alt="Selected projects"></picture></a>
-
-<a href="https://github.com/mekala27-45/trajectory"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/trajectory-dark.svg"><img src="./profile/cards/trajectory-light.svg" width="49%" alt="trajectory. Compare coding agents on the same tasks and replay the failures. Python, LLM evaluation, OpenTelemetry"></picture></a> <a href="https://github.com/mekala27-45/hardcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hardcase-dark.svg"><img src="./profile/cards/hardcase-light.svg" width="49%" alt="hardcase. Compare retrieval models on 300 held-out scientific queries. Python, Search, ONNX, INT8"></picture></a>
-
-<a href="https://github.com/mekala27-45/frontdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/frontdesk-dark.svg"><img src="./profile/cards/frontdesk-light.svg" width="49%" alt="frontdesk. Replay booking requests and check that retries create one appointment. Python, FastAPI, PostgreSQL, Next.js"></picture></a> <a href="https://github.com/mekala27-45/northstar"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/northstar-dark.svg"><img src="./profile/cards/northstar-light.svg" width="49%" alt="northstar. Explore 99,433 orders and check how refunds affect revenue. HTML, SQL, DuckDB, dbt"></picture></a>
-
-<p align="center"><a href="https://mekala27-45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/portfolio-dark.svg"><img src="./profile/cards/portfolio-light.svg" width="23%" alt="Portfolio"></picture></a> <a href="https://github.com/mekala27-45"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/github-dark.svg"><img src="./profile/cards/github-light.svg" width="23%" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/ajaymekala/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/linkedin-dark.svg"><img src="./profile/cards/linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a> <a href="mailto:mekalaajayk@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/email-dark.svg"><img src="./profile/cards/email-light.svg" width="23%" alt="Email"></picture></a></p>
-<!-- /profile-cards -->
-
-**[Browse the live demos](https://mekala27-45.github.io/#experiments)** · [Trace an agent error](https://mekala27-45.github.io/trajectory/agents/) · [Check a sales total](https://mekala27-45.github.io/sheetwise/) · [Review a Rust patch](https://mekala27-45.github.io/repopilot/)
-
-<a name="skills"></a>
-<details open>
-<summary><strong>Skills</strong> · Networking, verification and software engineering</summary>
+## Skills
 
 | Area | Skills and tools |
 | --- | --- |
@@ -55,10 +44,7 @@ Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger tab
 | **Databases and analytics** | `PostgreSQL` `SQL Server` `SQLite` `DuckDB` `Snowflake` `pandas` `Polars` [`A/B testing`](https://github.com/mekala27-45/readout) `CUPED` `Tableau` `Power BI` [`Dashboards`](https://github.com/mekala27-45/northstar) |
 | **Infrastructure** | `Git` `Docker` `GitHub Actions` `Terraform` `Azure App Service` [`OpenTelemetry`](https://github.com/mekala27-45/tracepath) `Distributed tracing` |
 
-</details>
-
-<details>
-<summary><strong>Open source</strong> · 20 selected merges across 15 repositories</summary>
+## Open source
 
 **[20 merged pull requests in 15 external repositories](https://github.com/mekala27-45/mekala27-45/blob/main/CONTRIBUTIONS.md)** · [Filter by topic](https://mekala27-45.github.io/contributions) · December 2026
 
@@ -93,16 +79,16 @@ Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger tab
 
 </details>
 
-</details>
+## Case studies
+
+- [How Feast turned 90% into 45%](https://mekala27-45.github.io/writing/feast-missing-values) · A monitor missed a nearly empty feature.
+- [One retry for two callers](https://mekala27-45.github.io/writing/mcp-handshake-retry) · Two Python requests shared a failed connection. What should happen next?
+- [Two totals on one receipt](https://mekala27-45.github.io/writing/pagebound-receipt-totals#receipt-review) · The number beside TOTAL and the next number in reading order differed by 5,000 IDR.
+
+[All engineering notes](https://mekala27-45.github.io/writing) · [Pagebound work in progress](https://github.com/mekala27-45/pagebound/pull/1)
 
 <details>
-<summary><strong>Explore my work</strong> · Project demos, case studies and background</summary>
-
-I build full-stack applications and AI systems. My work ranges from training transformers and running computer vision in a browser to securing agent tools and tracing network delays. I use data engineering and analytics to see where these systems fail and measure whether a fix helps.
-
-Previously worked at Walmart and Tech Mahindra.
-
-## Explore my work
+<summary><strong>More projects</strong> · Browse by skill, demo or source code</summary>
 
 | Area | Start here |
 | --- | --- |
@@ -125,14 +111,6 @@ Previously worked at Walmart and Tech Mahindra.
 
 **[DataTrust SQL](https://github.com/mekala27-45/datatrust-sql)** · A $100 sale with two refunds leaves $75. One query reports $175. [Trace the extra $100](https://mekala27-45.github.io/datatrust-sql/) and compare four queries across nine test cases.
 
-## Case studies
-
-- [How Feast turned 90% into 45%](https://mekala27-45.github.io/writing/feast-missing-values) · A monitor missed a nearly empty feature.
-- [One retry for two callers](https://mekala27-45.github.io/writing/mcp-handshake-retry) · Two Python requests shared a failed connection. What should happen next?
-- [Two totals on one receipt](https://mekala27-45.github.io/writing/pagebound-receipt-totals#receipt-review) · The number beside TOTAL and the next number in reading order differed by 5,000 IDR.
-
-[All engineering notes](https://mekala27-45.github.io/writing) · [Pagebound work in progress](https://github.com/mekala27-45/pagebound/pull/1)
-
 <details>
 <summary>More projects in data engineering, forecasting and experimentation</summary>
 
@@ -142,13 +120,13 @@ Previously worked at Walmart and Tech Mahindra.
 
 </details>
 
+</details>
+
 ---
 
 **New Jersey, USA** · MS in Data Science, Montclair State University<br>
 Open to opportunities in software, data, analytics and AI. [Get in touch](mailto:mekalaajayk@gmail.com)
 
-</details>
+Previously worked at Walmart and Tech Mahindra.
 
-<!-- profile-footer -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><img src="./profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture>
-<!-- /profile-footer -->
+[Get in touch](https://mekala27-45.github.io/#contact) · [Back to projects](#selected-projects)
