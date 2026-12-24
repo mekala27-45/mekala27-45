@@ -17,7 +17,7 @@ XDP Watch replays the same trace through two flow tables in Rust. At 800 ms, onl
 | Project | What I found |
 | --- | --- |
 | **[Trajectory](https://github.com/mekala27-45/trajectory)** | In 120 recorded runs, **29 of 70** passing runs included an invalid tool call. [Trace an agent error](https://mekala27-45.github.io/trajectory/agents/) |
-| **[Frontdesk](https://github.com/mekala27-45/frontdesk)** | When 50 requests competed for one appointment in a local test, PostgreSQL recorded **one booking**. [Inspect the test](https://mekala27-45.github.io/frontdesk/evidence/) |
+| **[Frontdesk](https://github.com/mekala27-45/frontdesk)** | When 50 requests competed for one appointment in a local test, PostgreSQL recorded **one booking**. [Inspect the test](https://github.com/mekala27-45/frontdesk#the-scheduling-proof) |
 | **[Hardcase](https://github.com/mekala27-45/hardcase)** | Fine-tuning moved mean nDCG@10 from **0.6451 to 0.6602** on 300 held-out queries. [Compare rankings](https://mekala27-45.github.io/hardcase/) |
 | **[Northstar](https://github.com/mekala27-45/northstar)** | In a dataset of **99,433 orders**, sparse coverage made the latest weeks hard to compare. [Check weekly sales](https://mekala27-45.github.io/northstar/) |
 
@@ -90,7 +90,7 @@ XDP Watch replays the same trace through two flow tables in Rust. At 800 ms, onl
 - [One retry for two callers](https://mekala27-45.github.io/writing/mcp-handshake-retry) · Two Python requests shared a failed connection. What should happen next?
 - [Two totals on one receipt](https://mekala27-45.github.io/writing/pagebound-receipt-totals#receipt-review) · The number beside TOTAL and the next number in reading order differed by 5,000 IDR.
 
-[All engineering notes](https://mekala27-45.github.io/writing) · [Pagebound work in progress](https://github.com/mekala27-45/pagebound/pull/1)
+[All engineering notes](https://mekala27-45.github.io/writing) · [Pagebound receipt review](https://github.com/mekala27-45/pagebound#review-receipt-totals-before-export)
 
 <details>
 <summary><strong>More projects</strong> · Browse by skill, demo or source code</summary>
