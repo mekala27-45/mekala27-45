@@ -1,52 +1,31 @@
 [![Ajay Mekala | Software engineer working on networking, verification, data and AI](./profile/engineering.svg)](https://mekala27-45.github.io/)
 
-**[Portfolio](https://mekala27-45.github.io/)** · [Projects](#selected-projects) · [Skills](#skills) · [Open source](#open-source) · [Writing](https://mekala27-45.github.io/writing) · [LinkedIn](https://www.linkedin.com/in/ajaymekala/)
+**[Portfolio](https://mekala27-45.github.io/)** · [Projects](#selected-projects) · [Open source](#open-source) · [Skills](#skills) · [Writing](#case-studies) · [LinkedIn](https://www.linkedin.com/in/ajaymekala/)
 
-I build software for Linux networking, data systems and AI evaluation. I write tests that show exactly which packets, requests or model decisions changed.
+I build software for Linux networking, data systems and AI evaluation. I like finding the bug that survives a passing test.
 
 ## Selected projects
 
-| Project | Question | Try it |
-| --- | --- | --- |
-| [XDP Watch](https://github.com/mekala27-45/xdp-watch) · Rust | Can two rate limiters pass the same number of packets and disagree on which ones? | [Compare four packets](https://github.com/mekala27-45/xdp-watch#compare-two-table-sizes) |
-| [Trajectory](https://github.com/mekala27-45/trajectory) · Python | Which passing agent runs still made invalid calls? | [Trace a tool error](https://mekala27-45.github.io/trajectory/agents/) |
-| [Frontdesk](https://github.com/mekala27-45/frontdesk) · PostgreSQL | What happens when 50 requests compete for one appointment? | [Inspect the concurrency test](https://mekala27-45.github.io/frontdesk/evidence/) |
-| [Northstar](https://github.com/mekala27-45/northstar) · SQL | Is the latest week complete enough to compare sales? | [Explore orders](https://mekala27-45.github.io/northstar/) |
+### [XDP Watch](https://github.com/mekala27-45/xdp-watch) · Networking and verification
 
-**[Browse the live demos](https://mekala27-45.github.io/#experiments)** · [Trace an agent error](https://mekala27-45.github.io/trajectory/agents/) · [Check a sales total](https://mekala27-45.github.io/sheetwise/) · [Review a Rust patch](https://mekala27-45.github.io/repopilot/)
+**Both rate limiters passed two packets out of four. Only one packet passed both.**
 
-### Networking and verification
+XDP Watch replays the same trace through two flow tables in Rust. At 800 ms, only the larger table let flow B through. At 1,000 ms, only the smaller table did. A test that checked the total would have missed the difference.
 
-Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger table admitted flow B. At 1,000 ms, only the smaller table did. Checking each decision exposed a difference the totals hid. The Rust project uses offline replay and a loopback UDP relay.
+[Compare the decisions](https://github.com/mekala27-45/xdp-watch#compare-two-table-sizes) · [Read the four-packet input](https://github.com/mekala27-45/xdp-watch/blob/main/examples/capacity.txt) · [Inspect the Rust code](https://github.com/mekala27-45/xdp-watch/blob/main/src/compare.rs)
 
-- **[Tracepath](https://mekala27-45.github.io/tracepath/)** · Reconcile PostgreSQL receipts with OpenTelemetry spans to distinguish missing telemetry from failed requests.
-- **[Trajectory](https://mekala27-45.github.io/trajectory/reliability/)** · Replay agent failures and check proposed fixes with hidden tests in isolated containers.
-
-**Verification skills** · Python automation, Linux diagnostics, TCP/UDP, functional coverage, regression testing and CI/CD.
-
-**Architecture study** · NVIDIA BlueField DPUs, SmartNIC packet paths, SR-IOV and hardware offload.
-
-## Skills
-
-| Area | Skills and tools |
+| Project | What I found |
 | --- | --- |
-| **Linux and embedded systems** | `Linux administration` `Ubuntu` `Debian` `CentOS` `Enterprise Linux` `Virtualization` `Embedded systems` `Firmware validation` |
-| **NVIDIA BlueField study** | `DPU and SmartNIC architecture` `SoC boot and firmware compatibility` `Host and Arm packet paths` `SR-IOV virtual functions` `Hardware offload counters` `MTU and VLAN troubleshooting` |
-| **Networking** | `Layer 2-4 protocols` `DNS` `TCP` `UDP` `TLS` `HTTP` [`Network latency analysis`](https://github.com/mekala27-45/hopmark) |
-| **Verification** | `Verification plans` `Functional coverage` `Code coverage` `Assertion-based verification` `Regression testing` `Non-functional testing` |
-| **Test automation** | `pytest` `xUnit` `Test frameworks` `Verification utilities` `Execution monitoring` `CI/CD pipelines` `Software development lifecycle` |
-| **Diagnostics** | `System-level debugging` `Failure analysis` `Performance testing` `Reliability testing` `Security validation` |
-| **Languages** | `Python` `SQL` `TypeScript` `JavaScript` `C#` `C++` [`Rust`](https://github.com/mekala27-45/xdp-watch) |
-| **Web and APIs** | [`FastAPI`](https://github.com/mekala27-45/frontdesk) `Pydantic` `Next.js` `Node.js` `Streamlit` `.NET` `ASP.NET Core` `Entity Framework Core` `REST APIs` |
-| **AI and deep learning** | [`PyTorch`](https://github.com/mekala27-45/nanogpt-lab) `Transformers` `Fine-tuning` `Knowledge distillation` `Quantization` `ONNX` [`Computer vision`](https://github.com/mekala27-45/edge-vision) `Information retrieval` [`RAG`](https://github.com/mekala27-45/grounded-rag) [`Agent evaluation`](https://github.com/mekala27-45/trajectory) [`MCP access controls`](https://github.com/mekala27-45/mcp-llm-gateway) |
-| **Machine learning** | `Feature engineering` `LightGBM` `XGBoost` [`Forecasting`](https://github.com/mekala27-45/pricepoint) `Cross-validation` `Drift detection` `MLflow` |
-| **Data engineering** | [`PySpark`](https://github.com/mekala27-45/friction) `Databricks` `dbt` [`Kafka`](https://github.com/mekala27-45/stream-recovery) [`Flink`](https://github.com/mekala27-45/stream-recovery) `Parquet` `Data quality testing` |
-| **Databases and analytics** | `PostgreSQL` `SQL Server` `SQLite` `DuckDB` `Snowflake` `pandas` `Polars` [`A/B testing`](https://github.com/mekala27-45/readout) `CUPED` `Tableau` `Power BI` [`Dashboards`](https://github.com/mekala27-45/northstar) |
-| **Infrastructure** | `Git` `Docker` `GitHub Actions` `Terraform` `Azure App Service` [`OpenTelemetry`](https://github.com/mekala27-45/tracepath) `Distributed tracing` |
+| **[Trajectory](https://github.com/mekala27-45/trajectory)** | In 120 recorded runs, **29 of 70** passing runs included an invalid tool call. [Trace an agent error](https://mekala27-45.github.io/trajectory/agents/) |
+| **[Frontdesk](https://github.com/mekala27-45/frontdesk)** | When 50 requests competed for one appointment in a local test, PostgreSQL recorded **one booking**. [Inspect the test](https://mekala27-45.github.io/frontdesk/evidence/) |
+| **[Hardcase](https://github.com/mekala27-45/hardcase)** | Fine-tuning moved mean nDCG@10 from **0.6451 to 0.6602** on 300 held-out queries. [Compare rankings](https://mekala27-45.github.io/hardcase/) |
+| **[Northstar](https://github.com/mekala27-45/northstar)** | In a dataset of **99,433 orders**, sparse coverage made the latest weeks hard to compare. [Check weekly sales](https://mekala27-45.github.io/northstar/) |
+
+[Browse all demos](https://mekala27-45.github.io/#experiments) · [Check a sales total](https://mekala27-45.github.io/sheetwise/) · [Review a Rust patch](https://mekala27-45.github.io/repopilot/)
 
 ## Open source
 
-**[20 merged pull requests in 15 external repositories](https://github.com/mekala27-45/mekala27-45/blob/main/CONTRIBUTIONS.md)** · [Filter by topic](https://mekala27-45.github.io/contributions) · December 2026
+**[21 selected merges across 16 external repositories](https://github.com/mekala27-45/mekala27-45/blob/main/CONTRIBUTIONS.md)** · [Filter by topic](https://mekala27-45.github.io/contributions) · December 2026
 
 | Project | What changed |
 | --- | --- |
@@ -56,10 +35,11 @@ Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger tab
 | [Uber CausalML #1104](https://github.com/uber/causalml/pull/1104) | Rescaled bootstrap estimates for two uplift metrics. In simulations, coverage of 95% intervals rose from 61% to 94%. |
 
 <details>
-<summary>See the other 16 merged changes</summary>
+<summary>Show 17 more merged changes</summary>
 
 | Project | What changed |
 | --- | --- |
+| [Nixtla utilsforecast #359](https://github.com/Nixtla/utilsforecast/pull/359) | Kept forecast steps aligned when an observation was missing. If step 2 has no result, steps 3 and 4 keep their original numbers. |
 | [ByteDance DeerFlow #9046](https://github.com/bytedance/deer-flow/pull/9046) | Kept multiline prompts from pushing the model and token counts off the terminal status bar. |
 | [Mozilla AI any-llm #1760](https://github.com/mozilla-ai/any-llm/pull/1760) | Fixed tool schemas that described lists of Pydantic objects as lists of strings. |
 | [Mirascope #3082](https://github.com/Mirascope/mirascope/pull/3082) | Protected reusable response schemas from changes made by the Google SDK during a request. |
@@ -78,6 +58,31 @@ Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger tab
 | [DeepTutor #3344](https://github.com/HKUDS/DeepTutor/pull/3344) | Extended case-insensitive note search to Unicode so a search for STRASSE also finds Straße. |
 
 </details>
+
+## Skills
+
+**Networking and verification** · Python automation, Linux diagnostics, TCP/UDP, functional coverage, regression testing and CI/CD. XDP Watch supports offline replay and a loopback UDP relay.
+
+- **[Tracepath](https://mekala27-45.github.io/tracepath/)** · Reconcile PostgreSQL receipts with OpenTelemetry spans to distinguish missing telemetry from failed requests.
+- **[Trajectory](https://mekala27-45.github.io/trajectory/reliability/)** · Replay agent failures and check proposed fixes with hidden tests in isolated containers.
+
+**NVIDIA BlueField architecture study** · I’m studying how packets move between the host and Arm cores, and how to use offload counters to check the path.
+
+| Area | Skills and tools |
+| --- | --- |
+| **Linux and embedded systems** | `Linux administration` `Ubuntu` `Debian` `CentOS` `Enterprise Linux` `Virtualization` `Embedded systems` `Firmware validation` |
+| **NVIDIA BlueField study** | `DPU and SmartNIC architecture` `SoC boot and firmware compatibility` `Host and Arm packet paths` `SR-IOV virtual functions` `Hardware offload counters` `MTU and VLAN troubleshooting` |
+| **Networking** | `Layer 2-4 protocols` `DNS` `TCP` `UDP` `TLS` `HTTP` [`Network latency analysis`](https://github.com/mekala27-45/hopmark) |
+| **Verification** | `Verification plans` `Functional coverage` `Code coverage` `Assertion-based verification` `Regression testing` `Non-functional testing` |
+| **Test automation** | `pytest` `xUnit` `Test frameworks` `Verification utilities` `Execution monitoring` `CI/CD pipelines` `Software development lifecycle` |
+| **Diagnostics** | `System-level debugging` `Failure analysis` `Performance testing` `Reliability testing` `Security validation` |
+| **Languages** | `Python` `SQL` `TypeScript` `JavaScript` `C#` `C++` [`Rust`](https://github.com/mekala27-45/xdp-watch) |
+| **Web and APIs** | [`FastAPI`](https://github.com/mekala27-45/frontdesk) `Pydantic` `Next.js` `Node.js` `Streamlit` `.NET` `ASP.NET Core` `Entity Framework Core` `REST APIs` |
+| **AI and deep learning** | [`PyTorch`](https://github.com/mekala27-45/nanogpt-lab) `Transformers` `Fine-tuning` `Knowledge distillation` `Quantization` `ONNX` [`Computer vision`](https://github.com/mekala27-45/edge-vision) `Information retrieval` [`RAG`](https://github.com/mekala27-45/grounded-rag) [`Agent evaluation`](https://github.com/mekala27-45/trajectory) [`MCP access controls`](https://github.com/mekala27-45/mcp-llm-gateway) |
+| **Machine learning** | `Feature engineering` `LightGBM` `XGBoost` [`Forecasting`](https://github.com/mekala27-45/pricepoint) `Cross-validation` `Drift detection` `MLflow` |
+| **Data engineering** | [`PySpark`](https://github.com/mekala27-45/friction) `Databricks` `dbt` [`Kafka`](https://github.com/mekala27-45/stream-recovery) [`Flink`](https://github.com/mekala27-45/stream-recovery) `Parquet` `Data quality testing` |
+| **Databases and analytics** | `PostgreSQL` `SQL Server` `SQLite` `DuckDB` `Snowflake` `pandas` `Polars` [`A/B testing`](https://github.com/mekala27-45/readout) `CUPED` `Tableau` `Power BI` [`Dashboards`](https://github.com/mekala27-45/northstar) |
+| **Infrastructure** | `Git` `Docker` `GitHub Actions` `Terraform` `Azure App Service` [`OpenTelemetry`](https://github.com/mekala27-45/tracepath) `Distributed tracing` |
 
 ## Case studies
 
@@ -99,7 +104,7 @@ Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger tab
 
 [All projects by skill and recent builds](https://github.com/mekala27-45/mekala27-45/blob/main/PROJECTS.md)
 
-## Projects you can try
+### More demos
 
 **Source code** &nbsp; [Frontdesk](https://github.com/mekala27-45/frontdesk) · [Northstar](https://github.com/mekala27-45/northstar) · [Hardcase](https://github.com/mekala27-45/hardcase) · [Trajectory](https://github.com/mekala27-45/trajectory)
 
@@ -125,8 +130,8 @@ Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger tab
 ---
 
 **New Jersey, USA** · MS in Data Science, Montclair State University<br>
-Open to opportunities in software, data, analytics and AI. [Get in touch](mailto:mekalaajayk@gmail.com)
+Open to opportunities in software, networking, data and AI.
 
 Previously worked at Walmart and Tech Mahindra.
 
-[Get in touch](https://mekala27-45.github.io/#contact) · [Back to projects](#selected-projects)
+[Email me](mailto:mekalaajayk@gmail.com) · [Contact](https://mekala27-45.github.io/#contact) · [Back to projects](#selected-projects)
