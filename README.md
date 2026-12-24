@@ -1,6 +1,21 @@
 <!-- profile-cards -->
 <a href="https://mekala27-45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hero-dark.svg"><img src="./profile/cards/hero-light.svg" width="100%" alt="Ajay Mekala | Software engineer building AI and data systems | New Jersey, USA"></picture></a>
 
+## Software verification & networking
+
+I build regression tests for Linux networking and distributed systems. My starting point is a requirement, a failure I can reproduce and an assertion that catches it.
+
+**[XDP Watch · Replay the packet decisions](https://github.com/mekala27-45/xdp-watch#compare-two-table-sizes)**
+
+Two flow tables each admitted **2 of 4 packets**. At 800 ms, only the larger table admitted flow B. At 1,000 ms, only the smaller table did. Checking each decision exposed a difference the totals hid. The Rust project uses offline replay and a loopback UDP relay.
+
+- **[Tracepath](https://mekala27-45.github.io/tracepath/)** · Reconcile PostgreSQL receipts with OpenTelemetry spans to distinguish missing telemetry from failed requests.
+- **[Trajectory](https://mekala27-45.github.io/trajectory/reliability/)** · Replay agent failures and check proposed fixes with hidden tests in isolated containers.
+
+**Verification skills** · Python automation, Linux diagnostics, TCP/UDP, functional coverage, regression testing and CI/CD.
+
+**Architecture study** · NVIDIA BlueField DPUs, SmartNIC packet paths, SR-IOV and hardware offload.
+
 <a href="https://mekala27-45.github.io/writing"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="About Ajay Mekala. Recent public work across six repositories."></picture></a>
 
 <a href="#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Python, TypeScript, JavaScript, Next.js, Node.js, FastAPI, .NET, Rust, PyTorch, pandas, PostgreSQL, Spark, Kafka, dbt, Docker, Git"></picture></a>
