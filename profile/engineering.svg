@@ -1,21 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 254" width="1080" height="254" role="img" aria-labelledby="title">
-  <title id="title">Ajay Mekala · Software engineering, networking, data and AI</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1200 384" width="1200" height="384" role="img" aria-labelledby="name description">
+  <title id="name">Ajay Mekala · Software engineer</title>
+  <desc id="description">Networking, verification, data and AI. A coral chip marked AM sits above a stack of circuit boards.</desc>
   <defs>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#355066"/></pattern>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#0b1630"/><stop offset=".55" stop-color="#101f3b"/><stop offset="1" stop-color="#0b1630"/>
+    </linearGradient>
+    <linearGradient id="copper" x2="1" y2=".8">
+      <stop stop-color="#ffb778"/><stop offset=".55" stop-color="#ff603d"/><stop offset="1" stop-color="#f84c28"/>
+    </linearGradient>
+    <linearGradient id="silicon" x2="1" y2=".3">
+      <stop stop-color="#286187"/><stop offset=".65" stop-color="#163656"/><stop offset="1" stop-color="#164567"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#037ca9" stop-opacity=".48"/><stop offset="1" stop-color="#037ca9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.2" fill="#6196af" opacity=".46"/>
+    </pattern>
+    <pattern id="slots" width="12" height="24" patternUnits="userSpaceOnUse">
+      <path d="M1 0V24" stroke="#61e5fa" stroke-width="4"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="1200" height="384" rx="24"/></clipPath>
+    <g id="plate" stroke-linejoin="round">
+      <path d="M-184 0v16L0 108l184-92V0" fill="#0b1630" stroke="#458ba9" stroke-width="2"/>
+      <path d="M0 92v16l184-92V0Z" fill="#143453"/>
+      <path d="M-184 0L0-92 184 0 0 92Z" fill="url(#silicon)" stroke="#61e5fa" stroke-width="2"/>
+      <path d="M-164 0L0-82 164 0 0 82Z" fill="#10213c" stroke="#4082a1" stroke-width="1.5"/>
+      <g transform="matrix(1 .5 0 1 -165 14)"><rect width="72" height="8" fill="url(#slots)"/></g>
+      <path d="M38 81l66-33m6-3 17-8" fill="none" stroke="#ff9e65" stroke-width="4"/>
+    </g>
+    <g id="links" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-150 0L-211 0-260-24H-340M-130 16L-218 16-260 37H-328M-104 32L-207 32-278 68H-350" stroke="#478aa5" stroke-width="2"/>
+      <path d="M-136-15L-195-15-241-38H-318M-112 48L-188 48-288 98H-350" stroke="#61e5fa" stroke-width="3"/>
+      <g stroke="#61e5fa" fill="#0b1630" stroke-width="3">
+        <circle cx="-241" cy="-38" r="6"/><circle cx="-218" cy="16" r="5"/><circle cx="-278" cy="68" r="5"/>
+      </g>
+      <circle cx="-241" cy="74.5" r="6" fill="#ff603d"/>
+    </g>
+    <g id="vias" stroke="#61e5fa" stroke-width="2" fill="#0b1630">
+      <path d="M0 0V70" stroke-dasharray="4 5"/>
+      <ellipse cy="70" rx="6" ry="3.5"/><ellipse rx="6" ry="3.5"/>
+    </g>
   </defs>
-  <rect width="1080" height="254" rx="22" fill="#102438"/>
-  <rect x="594" width="470" height="254" fill="url(#dots)"/>
-  <g font-family="Verdana, sans-serif">
-    <text x="48" y="56" font-size="18" letter-spacing="4" fill="#86efd1">SOFTWARE ENGINEER</text>
-    <text x="44" y="148" font-family="Georgia, serif" font-size="88" fill="#f3faf9">Ajay Mekala</text>
-    <text x="48" y="209" font-size="24" fill="#cee1eb">Networking · Verification · Data · AI</text>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="384" fill="url(#sky)"/>
+    <rect x="684" width="516" height="384" fill="url(#dots)"/>
+    <ellipse cx="917" cy="185" rx="355" ry="229" fill="url(#halo)"/>
+    <g transform="translate(919 0)">
+      <use xlink:href="#links" transform="translate(0 242) scale(-1 1)"/>
+      <use xlink:href="#links" transform="translate(0 132) scale(.64 -1)"/>
+      <use xlink:href="#plate" y="249"/>
+      <use xlink:href="#vias" x="-157" y="178"/><use xlink:href="#vias" x="157" y="178"/>
+      <use xlink:href="#vias" x="-50" y="228"/><use xlink:href="#vias" x="50" y="228"/>
+      <use xlink:href="#plate" y="171"/>
+      <g fill="none" stroke="#61e5fa" stroke-width="2">
+        <path d="M-107 131l-43 21v19l45 22 15 1 39 20M107 131l43 21v19l-45 22h-15l-39 21"/>
+        <path d="M-70 216l44 22h52l44-22"/>
+        <path d="M-65 226l33 17h64l33-17"/>
+      </g>
+      <g fill="#ff9255">
+        <circle cx="-70" cy="216" r="4"/><circle cx="70" cy="216" r="4"/>
+        <circle cx="-150" cy="171" r="4"/><circle cx="150" cy="171" r="4"/>
+      </g>
+      <use xlink:href="#vias" x="-114" y="110"/><use xlink:href="#vias" x="114" y="110"/>
+      <use xlink:href="#vias" x="0" y="155"/>
+      <g transform="translate(0 94)" stroke-linejoin="round">
+        <path d="M-137 0v25L0 94l137-69V0" fill="#c63728" stroke="#ff8256" stroke-width="2"/>
+        <path d="M0 69v25l137-69V0Z" fill="#852835"/>
+        <path d="M-137 0L0-69 137 0 0 69Z" fill="url(#copper)" stroke="#ffc898" stroke-width="2"/>
+        <path d="M-113 0L0-57 113 0 0 57Z" fill="none" stroke="#ffd6a8" stroke-width="1.5"/>
+        <g transform="matrix(1 .5 -1 .5 0 0)" stroke="#0b1630" stroke-width="8" fill="none">
+          <path d="M-38 20L-23-20h4L-4 20M-33 6h24M4 20V-20l17 23 17-23v40"/>
+        </g>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+      <g fill="#ff603d" transform="translate(58 62)">
+        <path d="M0 18L11-4H19L8 18ZM14 18L25-4H33L22 18ZM28 18L39-4H47L36 18Z"/>
+      </g>
+      <text x="126" y="80" fill="#61e5fa" font-size="26" letter-spacing="4">SOFTWARE ENGINEER</text>
+      <text x="51" y="212" font-size="110" fill="#f7f5ed" letter-spacing="-5" textLength="600" lengthAdjust="spacingAndGlyphs">Ajay Mekala</text>
+      <path d="M59 267H650" stroke="#3b5470" stroke-width="2"/>
+      <path d="M59 267H154" stroke="#ff603d" stroke-width="5"/>
+      <text x="58" y="324" font-weight="normal" font-size="33" fill="#f7f5ed" textLength="590" lengthAdjust="spacingAndGlyphs">Networking <tspan fill="#ff9677">/</tspan> Verification <tspan fill="#ff9677">/</tspan> Data <tspan fill="#ff9677">/</tspan> AI</text>
+    </g>
   </g>
-  <g fill="none" stroke-width="4" stroke-linejoin="round">
-    <path d="M620 127 H668 L740 55 H816 L960 199 H1020" stroke="#86efd1"/>
-    <path d="M620 127 H668 L740 199 H816 L960 55 H1020" stroke="#f8bd70"/>
-    <path d="M620 127 H1020" stroke="#cee1eb" stroke-dasharray="6 10"/>
-  </g>
-  <circle cx="1020" cy="55" r="10" fill="#f8bd70"/>
-  <circle cx="1020" cy="127" r="10" fill="#cee1eb"/>
-  <circle cx="1020" cy="199" r="10" fill="#86efd1"/>
 </svg>
