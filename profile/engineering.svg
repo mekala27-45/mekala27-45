@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 254" width="1080" height="254" role="img" aria-labelledby="title">
+  <title id="title">Ajay Mekala · Software engineering, networking, data and AI</title>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#355066"/></pattern>
+  </defs>
+  <rect width="1080" height="254" rx="22" fill="#102438"/>
+  <rect x="594" width="470" height="254" fill="url(#dots)"/>
+  <g font-family="Verdana, sans-serif">
+    <text x="48" y="56" font-size="18" letter-spacing="4" fill="#86efd1">SOFTWARE ENGINEER</text>
+    <text x="44" y="148" font-family="Georgia, serif" font-size="88" fill="#f3faf9">Ajay Mekala</text>
+    <text x="48" y="209" font-size="24" fill="#cee1eb">Networking · Verification · Data · AI</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linejoin="round">
+    <path d="M620 127 H668 L740 55 H816 L960 199 H1020" stroke="#86efd1"/>
+    <path d="M620 127 H668 L740 199 H816 L960 55 H1020" stroke="#f8bd70"/>
+    <path d="M620 127 H1020" stroke="#cee1eb" stroke-dasharray="6 10"/>
+  </g>
+  <circle cx="1020" cy="55" r="10" fill="#f8bd70"/>
+  <circle cx="1020" cy="127" r="10" fill="#cee1eb"/>
+  <circle cx="1020" cy="199" r="10" fill="#86efd1"/>
+</svg>
