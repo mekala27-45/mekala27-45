@@ -16,6 +16,7 @@ XDP Watch replays the same trace through two flow tables in Rust. At 800 ms, onl
 
 | Project | What I found |
 | --- | --- |
+| **[Rankshift](https://github.com/mekala27-45/rankshift)** | A fine-tuned encoder improved mean search quality, yet **21 of 300 queries got worse**. [Inspect the losses and set a release threshold](https://mekala27-45.github.io/rankshift/) |
 | **[Trajectory](https://github.com/mekala27-45/trajectory)** | In 120 recorded runs, **29 of 70** passing runs included an invalid tool call. [Trace an agent error](https://mekala27-45.github.io/trajectory/agents/) |
 | **[Frontdesk](https://github.com/mekala27-45/frontdesk)** | When 50 requests competed for one appointment in a local test, PostgreSQL recorded **one booking**. [Inspect the test](https://github.com/mekala27-45/frontdesk#the-scheduling-proof) |
 | **[Hardcase](https://github.com/mekala27-45/hardcase)** | Fine-tuning moved mean nDCG@10 from **0.6451 to 0.6602** on 300 held-out queries. [Compare rankings](https://mekala27-45.github.io/hardcase/) |
