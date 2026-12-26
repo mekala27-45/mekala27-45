@@ -26,7 +26,7 @@ XDP Watch replays the same trace through two flow tables in Rust. At 800 ms, onl
 
 ## Open source
 
-**[21 selected merges across 16 external repositories](https://github.com/mekala27-45/mekala27-45/blob/main/CONTRIBUTIONS.md)** · [Filter by topic](https://mekala27-45.github.io/contributions) · December 2026
+**[28 selected merges across 18 external repositories](https://github.com/mekala27-45/mekala27-45/blob/main/CONTRIBUTIONS.md)** · [Filter by topic](https://mekala27-45.github.io/contributions) · December 2026
 
 | Project | What changed |
 | --- | --- |
@@ -36,10 +36,17 @@ XDP Watch replays the same trace through two flow tables in Rust. At 800 ms, onl
 | [Uber CausalML #1104](https://github.com/uber/causalml/pull/1104) | Rescaled bootstrap estimates for two uplift metrics. In simulations, coverage of 95% intervals rose from 61% to 94%. |
 
 <details>
-<summary>Show 17 more merged changes</summary>
+<summary>Show 24 more merged changes</summary>
 
 | Project | What changed |
 | --- | --- |
+| [Feast #7327](https://github.com/feast-dev/feast/pull/7327) | Fixed Arrow conversion for UUID lists and sets when the first collection is empty. |
+| [dbt-duckdb #1056](https://github.com/duckdb/dbt-duckdb/pull/1056) | Kept spaces and hyphens in Python model aliases from breaking SQL that references the temporary dataframe. |
+| [DoWhy #1898](https://github.com/py-why/dowhy/pull/1898) | Made the significance test evaluate the reported average effect when a regression includes effect modifiers. |
+| [DoWhy #1897](https://github.com/py-why/dowhy/pull/1897) | Preserved the requested treatment and control values when bootstrapping the null distribution. |
+| [Hugging Face Sentence Transformers #4548](https://github.com/huggingface/sentence-transformers/pull/4548) | Prevented sparse encoder training from requesting more active features than a small model has available. |
+| [Nixtla utilsforecast #390](https://github.com/Nixtla/utilsforecast/pull/390) | Separated nanosecond overflow from valid microsecond dates in the offset tests. |
+| [Nixtla utilsforecast #387](https://github.com/Nixtla/utilsforecast/pull/387) | Reported mismatched category IDs before a pandas 3 warning could hide the offending values. |
 | [Nixtla utilsforecast #359](https://github.com/Nixtla/utilsforecast/pull/359) | Kept forecast steps aligned when an observation was missing. If step 2 has no result, steps 3 and 4 keep their original numbers. |
 | [ByteDance DeerFlow #9046](https://github.com/bytedance/deer-flow/pull/9046) | Kept multiline prompts from pushing the model and token counts off the terminal status bar. |
 | [Mozilla AI any-llm #1760](https://github.com/mozilla-ai/any-llm/pull/1760) | Fixed tool schemas that described lists of Pydantic objects as lists of strings. |

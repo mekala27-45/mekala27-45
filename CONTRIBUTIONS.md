@@ -1,6 +1,6 @@
 # Open source contributions
 
-**21 pull requests merged across 16 external repositories** · December 2026
+**28 pull requests merged across 18 external repositories** · December 2026
 
 I like investigating bugs that leave the output looking plausible. In Feast, a dashboard could show 45% missing data when a feature was 90% empty. In XGBoost, a classifier could finish training with the wrong objective.
 
@@ -21,6 +21,11 @@ I like investigating bugs that leave the output looking plausible. In Feast, a d
 
 | Pull request | What changed |
 | --- | --- |
+| [DoWhy #1898](https://github.com/py-why/dowhy/pull/1898) | Made the significance test evaluate the reported average effect when a regression includes effect modifiers. |
+| [DoWhy #1897](https://github.com/py-why/dowhy/pull/1897) | Preserved the requested treatment and control values when bootstrapping the null distribution. |
+| [Hugging Face Sentence Transformers #4548](https://github.com/huggingface/sentence-transformers/pull/4548) | Prevented sparse encoder training from requesting more active features than a small model has available. |
+| [Nixtla utilsforecast #390](https://github.com/Nixtla/utilsforecast/pull/390) | Separated nanosecond overflow from valid microsecond dates in the offset tests. |
+| [Nixtla utilsforecast #387](https://github.com/Nixtla/utilsforecast/pull/387) | Reported mismatched category IDs before a pandas 3 warning could hide the offending values. |
 | [Nixtla utilsforecast #359](https://github.com/Nixtla/utilsforecast/pull/359) | Kept forecast steps aligned when an observation was missing. If step 2 has no result, steps 3 and 4 keep their original numbers. |
 | [Uber CausalML #1104](https://github.com/uber/causalml/pull/1104) | Rescaled bootstrap estimates for two uplift metrics. In simulations, coverage of 95% intervals rose from 61% to 94%. |
 | [aeon #4151](https://github.com/aeon-toolkit/aeon/pull/4151) | Preserved fractional results when the Yeo–Johnson transform receives integer time series. |
@@ -32,6 +37,8 @@ I like investigating bugs that leave the output looking plausible. In Feast, a d
 
 | Pull request | What changed |
 | --- | --- |
+| [Feast #7327](https://github.com/feast-dev/feast/pull/7327) | Fixed Arrow conversion for UUID lists and sets when the first collection is empty. |
+| [dbt-duckdb #1056](https://github.com/duckdb/dbt-duckdb/pull/1056) | Kept spaces and hyphens in Python model aliases from breaking SQL that references the temporary dataframe. |
 | [Feast #7288](https://github.com/feast-dev/feast/pull/7288) | Fixed a monitoring report that showed a maximum missing rate of 45% when one feature was 90% empty. |
 | [Feast #7301](https://github.com/feast-dev/feast/pull/7301) | Aligned the dates shown in monitoring reports with the window actually queried when only an end date is given. |
 | [Apache Iceberg #4661](https://github.com/apache/iceberg-python/pull/4661) | Made deletes match scans for non-null filters on floating-point columns containing NaN. |
