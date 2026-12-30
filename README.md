@@ -2,7 +2,7 @@
 
 **[Portfolio](https://mekala27-45.github.io/)** · [Projects](#selected-projects) · [Open source](#open-source) · [Skills](#skills) · [Writing](#case-studies) · [LinkedIn](https://www.linkedin.com/in/ajaymekala/)
 
-I build software for Linux networking, data systems and AI evaluation. I like finding the bug that survives a passing test.
+I write Python and Rust tools that reproduce failures on Linux and turn them into regression tests. Recent work covers packet replay, rate limiting, coding agent evaluation and data pipelines.
 
 ## Selected projects
 
@@ -74,23 +74,16 @@ XDP Watch replays the same trace through two flow tables in Rust. At 800 ms, onl
 - **[Tracepath](https://mekala27-45.github.io/tracepath/)** · Reconcile PostgreSQL receipts with OpenTelemetry spans to distinguish missing telemetry from failed requests.
 - **[Trajectory](https://mekala27-45.github.io/trajectory/reliability/)** · Replay agent failures and check proposed fixes with hidden tests in isolated containers.
 
-**NVIDIA BlueField architecture study** · I’m studying how packets move between the host and Arm cores, and how to use offload counters to check the path.
+NVIDIA BlueField architecture study: I am studying how packets move between the host and the Arm cores on BlueField, and how offload counters confirm the path.
 
 | Area | Skills and tools |
 | --- | --- |
-| **Linux and embedded systems** | `Linux administration` `Ubuntu` `Debian` `CentOS` `Enterprise Linux` `Virtualization` `Embedded systems` `Firmware validation` |
-| **NVIDIA BlueField study** | `DPU and SmartNIC architecture` `SoC boot and firmware compatibility` `Host and Arm packet paths` `SR-IOV virtual functions` `Hardware offload counters` `MTU and VLAN troubleshooting` |
-| **Networking** | `Layer 2-4 protocols` `DNS` `TCP` `UDP` `TLS` `HTTP` [`Network latency analysis`](https://github.com/mekala27-45/hopmark) |
-| **Verification** | `Verification plans` `Functional coverage` `Code coverage` `Assertion-based verification` `Regression testing` `Non-functional testing` |
-| **Test automation** | `pytest` `xUnit` `Test frameworks` `Verification utilities` `Execution monitoring` `CI/CD pipelines` `Software development lifecycle` |
-| **Diagnostics** | `System-level debugging` `Failure analysis` `Performance testing` `Reliability testing` `Security validation` |
-| **Languages** | `Python` `SQL` `TypeScript` `JavaScript` `C#` `C++` [`Rust`](https://github.com/mekala27-45/xdp-watch) |
-| **Web and APIs** | [`FastAPI`](https://github.com/mekala27-45/frontdesk) `Pydantic` `Next.js` `Node.js` `Streamlit` `.NET` `ASP.NET Core` `Entity Framework Core` `REST APIs` |
-| **AI and deep learning** | [`PyTorch`](https://github.com/mekala27-45/nanogpt-lab) `Transformers` `Fine-tuning` `Knowledge distillation` `Quantization` `ONNX` [`Computer vision`](https://github.com/mekala27-45/edge-vision) `Information retrieval` [`RAG`](https://github.com/mekala27-45/grounded-rag) [`Agent evaluation`](https://github.com/mekala27-45/trajectory) [`MCP access controls`](https://github.com/mekala27-45/mcp-llm-gateway) |
-| **Machine learning** | `Feature engineering` `LightGBM` `XGBoost` [`Forecasting`](https://github.com/mekala27-45/pricepoint) `Cross-validation` `Drift detection` `MLflow` |
-| **Data engineering** | [`PySpark`](https://github.com/mekala27-45/friction) `Databricks` `dbt` [`Kafka`](https://github.com/mekala27-45/stream-recovery) [`Flink`](https://github.com/mekala27-45/stream-recovery) `Parquet` `Data quality testing` |
-| **Databases and analytics** | `PostgreSQL` `SQL Server` `SQLite` `DuckDB` `Snowflake` `pandas` `Polars` [`A/B testing`](https://github.com/mekala27-45/readout) `CUPED` `Tableau` `Power BI` [`Dashboards`](https://github.com/mekala27-45/northstar) |
-| **Infrastructure** | `Git` `Docker` `GitHub Actions` `Terraform` `Azure App Service` [`OpenTelemetry`](https://github.com/mekala27-45/tracepath) `Distributed tracing` |
+| **Test automation** | `Python` `pytest` `GitHub Actions` `Regression testing` `Functional coverage` `Failure triage` |
+| **Linux and networking** | `Linux administration` `TCP` `UDP` `Layer 2-4 protocols` [`Packet replay`](https://github.com/mekala27-45/xdp-watch) [`Latency analysis`](https://github.com/mekala27-45/hopmark) |
+| **Systems languages** | [`Rust`](https://github.com/mekala27-45/xdp-watch) `SQL` `TypeScript` |
+| **Observability** | [`OpenTelemetry`](https://github.com/mekala27-45/tracepath) `Prometheus` `Docker` |
+| **Data and ML** | `PySpark` `dbt` `PostgreSQL` `DuckDB` `PyTorch` `XGBoost` |
+| **Evaluation** | [`Coding agent evaluation`](https://github.com/mekala27-45/trajectory) `Benchmark design` `Hidden tests` |
 
 ## Case studies
 
